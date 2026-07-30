@@ -1,0 +1,132 @@
+@model QVSearchPortal.Models.LoadCollection
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+<div class="container-fluid" id="collectionPageContainer">
+        <div id="removeFromCollectionModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Remove Item(s) From Collection</h2>
+                    <span class="rc-close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <p>Are you sure you want to remove selected item(s) from the collection?</p>
+                </div>
+                <div class="modal-footer">
+                    <button id="removeCollectionItem" class="btn btn-danger">Remove</button>
+                    <button type="submit" class="btn btn-secondary rc-cancel">Cancel</button>
+                </div>
+            </div>
+        </div>
+        <div id="removeCollection" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Remove Collection</h2>
+                    <span class="rc-close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <p>Are you sure you want to delete this collection from the database? </p>
+                </div>
+                <div class="modal-footer">
+                    <button id="deleteCollection" type="submit" class="btn btn-primary">Yes</button>
+                    <button type="submit" class="btn btn-primary rc-cancel">No</button>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid">
+            <div class="row row-offcanvas">
+                <div class="sidebar-offcanvas sidebar">
+                    <div class="card panel-default coll-panel">
+                        <div class="card-header">My Collections</div>
+                        <div id="myCollections" class="card-body d-flex flex-column flex-shrink-0 text-dark bg-light atc-aside">
+                            <ul class="nav nav-pills flex-column mb-auto">
+                                @foreach (var item in Model.DocumentCollections)
+                                {
+                                    <li class="tab">
+                                        <a href="#" class="selectedCollection">
+                                            @item.CollectionName
+                                            <input class="editCollName form-control" type="text" style="display:none;width:30%;" />
+                                            <button style="display:none;" type="submit" class="btn btn-success saveEditCollName">Save</button>
+                                            <button style="display:none;" class="btn btn-light cancelEditCollName">Cancel</button>
+                                            @if (Model.IsAdmin == true)
+                                            {
+                                                <i class="fa fa-pencil-square-o coll-edit" aria-hidden="false"></i>
+                                                <span class="created-user" style="visibility:hidden;font-size:9px;">@item.CreatedUser</span>
+                                                <i class="fa fa-times-circle-o" aria-hidden="false"></i>
+                                            }  @if (Model.IsAdmin == false)
+                                            {
+                                                @if (Model.IsAdmin == false && @item.CollectionStatus == "Private")
+                                                {
+                                                    <i class="fa fa-pencil-square-o coll-edit" aria-hidden="false"></i>
+                                                    <span class="created-user" style="visibility:hidden;font-size:9px;">@item.CreatedUser</span>
+                                                    <i class="fa fa-times-circle-o" aria-hidden="false"></i>
+                                                }
+                                                @if (Model.IsAdmin == false && @item.CollectionStatus == "Public")
+                                                {
+                                                    <span class="created-user" style="visibility:hidden;font-size:9px;">@item.CreatedUser</span>
+                                                }
+                                            }
+                                            @if (@item.CollectionStatus == "Public")
+                                            {
+                                                <i class="fa fa-eye" aria-hidden="true"></i>
+                                            }
+                                            else
+                                            {
+                                                <i class="fa fa-eye-slash" aria-hidden="true"></i>
+                                            }
+                                        </a>
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    </div>
+                    <!--/.panel-->
+                    <div class="card panel-default search-panel">
+                        <div class="card-header">Search</div>
+                        <div class="card-body">
+                            <label for="exampleDataList" class="form-label">Search Collections</label>
+                            <input class="form-control" list="datalistOptions" id="exampleDataList" placeholder="Type to search...">
+                            <datalist id="datalistOptions">
+                                @foreach (var item in Model.DocumentCollections)
+                                {
+                                    <option class="selectedCollection">
+                                        @item.CollectionName
+                                    </option>
+                                    <span class="created-user" style="visibility:hidden;">@item.CreatedUser</span>
+
+                                }
+                            </datalist>
+                        </div>
+                    </div>
+                </div><!-- /.cols-->
+                <div class="side-menu">
+                    <p class="pull-right">
+                        <a type="button" class="btn-collections btn btn-sm coll-icon-btn"
+                           data-toggle="offcanvas"> <i class="fas fa-folder-plus coll-icon"></i></a>
+                    </p>
+                    <p class="pull-right">
+                        <a type="button" class="btn-search btn btn-sm search-icon-btn"
+                           data-toggle="offcanvas"> <i class="fas fa-search search-icon"></i></a>
+                    </p>
+                </div>
+                <div class="content">
+                    <p class="pull-right">
+                        <a type="button" class="btn btn-collapse btn-sm menu-toggle-btn" data-toggle="offcanvas"><i class="fas fa-arrow-right"></i></a>
+                    </p>
+
+                    <div class="text-left">
+                        <h1>
+                            <span class="glyphicon glyphicon-briefcase"></span>Collections
+                        </h1>
+                    </div>
+                    <div class="sf-loader-wrapper">
+                        <div class="spinner-border text-danger sf-loader"></div>
+                    </div>
+                    <div class="row">
+                        <div id="tableDiv" class="col-md-10 atc-stack">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        @*<div id="collectionPage"></div>*@
+</div>

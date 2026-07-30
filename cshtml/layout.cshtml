@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - QVSearchPortal</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/sidenav.css" />
+    <link rel="stylesheet" href="~/css/columndisplaysettings.css" />
+    <link rel="stylesheet" href="~/css/collection.css" />
+    <link rel="stylesheet" href="~/lib/datatables/media/css/jquery.dataTables.min.css" />
+    <link rel="stylesheet" href="~/lib/jquery-ui-1.12.1.custom/jquery-ui.min.css" />
+    <link rel="stylesheet" type="text/css" href="~/lib/datatables-buttons/buttons.dataTables.min.css" />
+    <link rel="stylesheet" href="~/lib/datatables-select-1.3.3-css/select.dataTables.min.css" />
+    <link rel="stylesheet" href="~/lib/fontawesome-free-5.15.4-web/css/all.min.css" />
+    <link rel="stylesheet" href="~/lib/toastr/build/toastr.min.css" />
+    <link rel="stylesheet" type="text/css" href="~/lib/Dist-DataTables-DataTables-master/css/jquery.dataTables.min.css" />
+    <link rel="stylesheet" href="~/lib/jquery-typeahead/2.11.0/jquery.typeahead.css" />
+    <link href="~/lib/select2-4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/lib/font-awesome/css/font-awesome.css" />
+   
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="~/lib/datatables/media/js/jquery.dataTables.min.js"></script>
+    <script src="~/lib/datatables.net/js/jquery.dataTables.min.js"></script>
+    <script src="~/lib/jquery-ui-1.12.1.custom/jquery-ui.min.js"></script>
+    <script src="~/lib/Dist-DataTables-Buttons-master/js/dataTables.buttons.min.js"></script>
+    <script src="~/lib/jszip/dist/jszip.min.js"></script>
+    <script src="~/lib/pdfmake/build/pdfmake.min.js"></script>
+    <script src="~/lib/pdfmake/build/vfs_fonts.js"></script>
+    <script src="~/lib/datatables.net-buttons/js/buttons.html5.min.js"></script>
+    <script src="~/lib/datatables.net-buttons/js/buttons.print.min.js"></script>
+    <script src="~/lib/toastr/toastr.js"></script>
+
+    <script src="~/lib/popper.js/popper.js"></script>
+    <script src="~/lib/datatables.net-select/js/dataTables.select.min.js"></script>
+    <script src="~/lib/modernizr.js/modernizr.js"></script>
+    <script src="~/lib/datatables.net-colreorderwithresize-npm/ColReorderWithResize.js"></script>
+    <script src="~/lib/colresizable/colResizable-1.6.js"></script>
+    <script src="~/lib/pdf-lib/dist/pdf-lib.min.js"></script>
+    <script src="~/lib/downloadjs/download.min.js"></script>
+    <script src="~/lib/buttons/2.0.1/js/buttons.colVis.min.js"></script>
+
+    <script src="~/lib/1.10.21/js/dataTables.bootstrap4.min.js"></script>
+    <script src="~/lib/ajax/libs/moment.js/2.26.0/moment.min.js"></script>
+    <script src="~/lib/plug-ins/1.10.21/dataRender/datetime.js"></script>
+    <script src="~/lib/plug-ins/1.10.11/sorting/date-eu.js"></script>
+    <script src="~/lib/plug-ins/1.11.3/sorting/date-dd-MMM-yyyy.js"></script>
+    <script src="~/lib/xlsx/dist/xlsx.full.min.js"></script>
+    <script src="~/lib/select2-4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="~/js/collection.js" asp-append-version="true"></script>
+</head>
+
+<body>
+        <nav class="navbar navbar-inverse">
+            <div class="container-fluid ml-main-nav">
+                <img class="ml-logo" src="~/Image/astellas.png" alt="Astellas Logo">
+                <b><a id="mlTitle" class="ml-title navbar-brand" asp-area="">Quality Docs Search Portal</a></b>
+                <ul class="navbar-nav">
+                     <li class="lo-nav-li nav-item">
+                        <a class="lo-nav-link list-item-link" asp-area="" asp-controller="DocumentSearch" asp-action="LoadCollections">Collections</a>
+                    </li>
+                    <li class="lo-nav-li nav-item">
+                        <a class="lo-nav-link list-item-link" asp-area="" asp-controller="DocumentSearch" asp-action="Index">Search</a>
+                    </li>
+                    <li class="lo-nav-li nav-item">
+                        <a class="lo-nav-link list-item-link"
+                            href="https://astellas.collibra.com/domain/90dcae1d-cab9-4dd7-b23a-bd632a9a2d02?view=42443ba6-82a8-40bc-84ee-df96d6334cf1"
+                            target="_blank">MDL</a>
+                    </li>
+                    <li class="lo-nav-li nav-item">
+                        <a class="lo-nav-link list-item-link"
+                            href="https://astaicsapaued1avp01.blob.core.windows.net/documents/CodeOfConduct.html"
+                            target="_blank">Code of Conduct</a>
+                    </li>
+                    <li class="lo-nav-li nav-item">
+                        <a class="lo-nav-link list-item-link"
+                            href="https://astaicsapaued1avp01.blob.core.windows.net/documents/CIA Relevant Pol and Proc _Val.xlsx"
+                            target="_blank">
+                            CIA Relevant POL/SOP
+                        </a>
+                    </li>
+                    <li class="lo-nav-li nav-item">
+                        <a class="lo-nav-link list-item-link"
+                            href="https://astaicsapaued1avp01.blob.core.windows.net/documents/Quality Docs Search Portal Job Aid.pdf"
+                            target="_blank">
+                            Job Aids
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    <section id="selectAllBanner" class="tp-banner">
+        <div class="col-12 tp-banner__content">
+            <p class="tp-banner__text">
+                <span class="tp-icon__circle">
+                    <i class="fa fa-check tp-icon" aria-hidden="true"></i>
+                </span>
+                <span class="tp-paragraph__text">Selected all <span id="numberOfRecords"></span> results on this
+                    page.</span>
+            </p>
+        </div>
+        <div class="tp-banner__cta">
+            <a id="closeSelectAllBannerBtn" class="tp-banner-left__link" href="">Close</a>
+            <a id="selectAllRecordsBtn" class="tp-banner-right__link" href="">Select all <span
+                    id="numberOfTotalRecords"></span> search results</a>
+        </div>
+    </section>
+    <div class="container-fluid">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+  
+      
+    <script src="~/js/index.js" asp-append-version="true"></script>
+    <script>
+        var listOfAllRowsOfData = [];
+        var listOfAllPaths = [];
+        var selectAllRecordsBtn = false;
+        var collName;
+        var createdUser;
+        var editCollName;
+        var newCollName;
+        var selectedCollName;
+        var editCreatedUser;
+        var selectedCreatedUser;
+        var downloadZip = document.getElementById('downloadZip');
+        var viewProperties = document.getElementById('viewProperties');
+        var listofAllDocNums = [];
+        var docNumsSelected;
+        var docNumList;
+
+        function getAllRecords() {
+            var arr = [];
+            var allRows = table.rows({
+                selected: false
+            });
+            //get list of all paths for download all to zip
+            listOfAllPaths = [];
+            for (var l = 1; l < allRows.context[0].aoData.length; l++) {
+                listOfAllPaths.push(allRows.context[0].aoData[l]._aData[29]);
+            };
+            listOfAllRowsOfData = [];
+            for (var j = 1; j < allRows.context[0].aoData.length; j++) {
+                arr.push(allRows.context[0].aoData[j].nTr.cells);
+            };
+
+            for (var i = 1; i < arr.length; i++) {
+                var listOfDataInEachRow = [];
+                for (var k = 1; k < arr[i].length; k++) {
+                    listOfDataInEachRow.push(arr[i][k].innerText);
+                    if (k == arr[0].length - 1) {
+                        listOfAllRowsOfData.push(listOfDataInEachRow);
+                    };
+                };
+            };
+        };
+        function removePreviousSelect() {
+            var oldSelectedColl = document.getElementsByClassName('selectedCollection');
+            for (var i = 0; i < oldSelectedColl.length; i++) {
+                oldSelectedColl[i].className = 'nav-link selectedCollection';
+            };
+        };
+        	$('#filename').change(function (event) {
+			zipFolderName = event.target.value;
+		});
+        function dwnloadZip() {
+            var selectedRowList = table.rows('.selected').data().toArray();
+            var pathList = [];
+            if (listOfAllPaths.length > 1) {
+                documentsSelected = listOfAllPaths;
+            } else {
+                for (var i = 0; i < selectedRowList.length; i++) {
+                    //if col is added change this
+                    pathList.push(selectedRowList[i][29]);
+                };
+                documentsSelected = pathList;
+            };
+        };
+		$('#downloadAsZip').click(function (e) {
+			e.preventDefault();
+			var args = {
+				documentsSelected: documentsSelected.join(),
+				zipFolderName: zipFolderName
+			};
+			$.ajax({
+				url: downloadFilesURL,
+				data: args,
+				method: 'GET',
+				contentType: 'application/json',
+				xhrFields: {
+					responseType: 'blob'
+				},
+				success: function (data) {
+					var a = document.createElement('a');
+					var blob = new Blob([data], {
+						type: "application/zip"
+					});
+					var url = window.URL.createObjectURL(blob);
+					/*var urlm = 'https://pdf-lib.js.org/assets/with_update_sections.pdf';
+					modifyPdf(urlm);
+					var testDocURL = 'https://astaicsapaued1avp01.blob.core.windows.net/documents/M_SPEC-AST-0003_v1.0.pdf';
+					modifyPdf(testDocURL);*/
+					a.href = url;
+					a.download = zipFolderName + '.zip';
+					document.body.append(a);
+					a.click();
+					a.remove();
+					window.URL.revokeObjectURL(url);
+					var docFileName = document.getElementById('filename');
+					docFileName.value = '';
+				}
+			});
+			var modal = document.getElementById("mySaveModal");
+			modal.style.display = "none";
+			var defaultOption = document.getElementById('defaultOption');
+			defaultOption.selected = true;
+		});
+
+        function displaySuccessNotification() {
+            toastr.options = {
+                "closeButton": true,
+                "newestOnTop": false,
+                "progressBar": false,
+                "positionClass": "toast-top-center",
+                "preventDuplicates": false,
+                "onclick": null,
+                "showDuration": "3000",
+                "hideDuration": "5000",
+                "timeOut": "5000",
+                "extendedTimeOut": "1000",
+                "showEasing": "swing",
+                "hideEasing": "linear",
+                "showMethod": "fadeIn",
+                "hideMethod": "fadeOut"
+            };
+            toastr.success("Collection Successfully Deleted!"); 
+        }; 
+     	
+       var defColumnView = [{
+			"visible": true,
+			"width": "50px"
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": true
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
+		}
+	    ];
+    	 $(document).ready(function () {
+            //col resize end
+            function getSelectedDocNumbers() {
+                var selectedRowList = table.rows('.selected').data().toArray();
+                docNumList = [];
+                var docsNumList = []; 
+                var num; 
+                var columnHeaders = table.columns().header();
+                for(var i = 0; i < columnHeaders.length; i++){ 
+                    if(columnHeaders[i].textContent == "Document Number"){
+                        num = i;
+                        for(var j = 0; j< selectedRowList.length; j++){ 
+                            docsNumList.push(selectedRowList[j][num]);
+                        };
+                    }
+                };
+                if (listofAllDocNums.length > 1) {
+                    docNumsSelected = listofAllDocNums;
+                } else {
+                    for (var i = 0; i < docsNumList.length; i++) {
+                        //if col is added change this
+                        docNumList.push(docsNumList[i]);
+                    };
+                    docNumsSelected = docNumList;
+                };
+	        };
+
+            function removeItemsFromCollection(arg){
+                var deleteCollectionItemsURL = "@(Url.Action("DeleteCollectionItems", "DocumentSearch"))";
+                    $.ajax({
+                        url: deleteCollectionItemsURL,
+                        data: arg,
+                        method: 'POST',
+                        success: function () {
+                            $('#removeFromCollectionModal').css('display', 'none');
+                            var removeFromCollectionOption = document.getElementById('removeFromCollection'); 
+                            removeFromCollectionOption.selected = true;
+                        },
+                        error: function (xhr, ajaxOptions, thrownError) {
+                            alert('Failed to retrieve',xhr, ajaxOptions, thrownError);
+                        }
+                    });
+                    toastr.success("Item(s) successfully removed from collection!");
+            };
+
+            function removeFromCollection() {
+                var loadCollectionsURL = "@(Url.Action("LoadCollections", "DocumentSearch"))";
+                setTimeout(() => {
+                    var loadGridByCollURL = "@(Url.Action("LoadGridByCollectionName", "DocumentSearch"))";
+                    var argss = { "collectionName": selectedCollName };
+                    $.ajax({
+                        url: loadGridByCollURL,
+                        data: argss,
+                        method: 'POST',
+                        dataType: 'html',
+                        success: function (data) {
+                            // var collectionsTable = $('#DT_load').DataTable();
+                            // collectionsTable.destroy();
+                            $("#tableDiv").html('');
+                            $("#tableDiv").html(data);
+                            //$("#DT_load").dataTable();
+                            loadDataTable(data);
+                    },
+                    error: function (xhr, ajaxOptions, thrownError) {
+                        alert('Failed to retrieve', xhr, ajaxOptions, thrownError);
+                    }
+                });
+                }, 3000);
+            };
+
+            $("#removeCollectionItem").click(function (e) {
+			    e.preventDefault();
+			    var selectedRowList = table.rows('.selected').data().toArray();
+                var docsNumList = []; 
+                var num; 
+                var columnHeaders = table.columns().header();
+                for(var i = 0; i < columnHeaders.length; i++){ 
+                    if(columnHeaders[i].textContent == "Document Number"){
+                        num = i;
+                        for(var j = 0; j < selectedRowList.length; j++){ 
+                            docsNumList.push(selectedRowList[j][num]);
+                        };
+                    }
+                };
+			    var documentNumberList = [];
+                if (listOfAllPaths.length > 1) {
+                    documentsSelected = listOfAllPaths;
+                } else {
+                    for (var i = 0; i < docsNumList.length; i++) {
+                        //if col is added change this
+                        documentNumberList.push(docNumList[i]);
+                    };
+                    numList = documentNumberList;
+                    documentsSelected = documentNumberList;
+                };
+                    var items = {
+                        "collectionName": selectedCollName, "createdBy": selectedCreatedUser, "documentNumbers": numList
+                    };
+                        
+                    var deleteCollectionItemsURL = "@(Url.Action("DeleteCollectionItems", "DocumentSearch"))";
+                    $.ajax({
+                        url: deleteCollectionItemsURL,
+                        data: items,
+                        method: 'POST',
+                        success: function () {
+                            $('#removeFromCollectionModal').css('display', 'none');
+                            var removeFromCollectionOption = document.getElementById('removeFromCollection'); 
+                            removeFromCollectionOption.selected = true;
+                            removeFromCollection();
+                        },
+                        error: function (xhr, ajaxOptions, thrownError) {
+                            alert('Failed to retrieve',xhr, ajaxOptions, thrownError);
+                        }
+                    });
+                    toastr.success("Item(s) successfully removed from collection!");
+                    removeFromCollection();
+                });
+
+                $('#tableDiv').on('click', function () {
+                    var actionDropDown = document.getElementsByClassName('rtp-dropdown')[0]; 
+                    $(actionDropDown).css("visibility", "visible");
+                    getSelectedDocNumbers();
+                    var checkedRows = document.getElementsByClassName('checkbox1');
+                    var dwnloadZip = document.getElementById('downloadZip').selected;
+                    var viewProperties = document.getElementById('viewProperties').selected;
+                     var removeFromCollection;
+                    if(document.getElementById('removeFromCollection')){
+                        removeFromCollection = document.getElementById('removeFromCollection').selected;
+                    }
+                     var selectedDropdown = ['none'];
+                    if(dwnloadZip === true){
+                        selectedDropdown[0] = 'downloadZip';
+                    }
+                    if (viewProperties === true) {
+                        selectedDropdown[0] = 'viewProperties';
+                    }
+                    if (removeFromCollection === true) {
+                        selectedDropdown[0] = 'removeFromCollection';
+                    }
+                    if (viewProperties !== true && dwnloadZip !== true && removeFromCollection !== true) {
+                        selectedDropdown[0] = 'none';
+                    }
+
+                    switch (selectedDropdown[0]) {
+                        case 'viewProperties':
+                            var modal = document.getElementById("myModal");
+                            modal.style.display = "block";
+                            break;
+                        case 'removeFromCollection':
+                            var modal = document.getElementById("removeFromCollectionModal");
+                            modal.style.display = "block";
+                            break;
+                        case 'downloadZip':
+                            var modal = document.getElementById("mySaveModal");
+                            modal.style.display = "block";
+                            //dwnloadZip();
+                            break;
+                        case 'none':
+
+                            break;
+                    }
+                });
+
+                $('.rc-cancel').click(function(e){
+                    e.preventDefault();
+                    var modal = document.getElementById("removeFromCollectionModal");
+                    modal.style.display = "none";
+                });
+
+                $('.rc-close').click(function(e){
+                    e.preventDefault();
+                    var modal = document.getElementById("removeFromCollectionModal");
+                    modal.style.display = "none";
+                });
+
+       /* $('#DT_load').on('click', function () {
+            console.log('clicked dtload');
+			var id = this.id;
+			var index = $.inArray(id, selected);
+			var start = table.page.info().start;
+			var end = table.page.info().end;
+			var displayedItems = end - start;
+			var selectedRows = document.getElementsByClassName("selected");
+              var actionBtn = document.getElementById('ddselected');
+                
+			if (index === -1) {
+				selected.push(id);
+			} else {
+				selected.splice(index, 1);
+			}
+			$(this).toggleClass('selected');
+           
+			$('#ddselected').toggleClass('rtp-dropdown');
+			//display buttons for the dropdown depending on how many selected
+            console.log(selectedRows.length);
+			if (selectedRows.length > 1) {
+				$('#ddselected').removeClass('rtp-dropdown');
+                 actionBtn.style.visibility = "visible";
+				downloadZip.style.display = 'block';
+				viewProperties.style.display = 'none';
+			} else if (selectedRows.length === 1) {
+				$('#ddselected').removeClass('rtp-dropdown');
+                actionBtn.style.visibility = "visible";
+				viewProperties.style.display = 'block';
+				downloadZip.style.display = 'none';
+			}else if (selectedRows.length == 0){
+                console.log('zero selected');
+               	var a = document.getElementById('ddselected');
+				a.style.visibility = 'hidden';
+            }*/
+			//check and uncheck select all checkbox depending on # of rows selected
+		/*	if (selectedRows.length !== displayedItems) {
+				document.getElementById('selectAll').checked = false;
+			} else if (selectedRows.length === displayedItems) {
+				document.getElementById('selectAll').checked = true;
+			}*/
+		//});
+        $('#closeSelectAllBannerBtn').on('click', function (e) {
+            e.preventDefault();
+            //Hide banner to select all checkboxes on all pages
+            var selectAllSearchResultsBanner = document.getElementById('selectAllBanner');
+            selectAllSearchResultsBanner.style.display = "none";
+            selectAllRecordsBtn = false;
+        });
+        $('#selectAllRecordsBtn').on('click', function (e) {
+            e.preventDefault();
+            //Hide banner to select all checkboxes on all pages
+            var selectAllSearchResultsBanner = document.getElementById('selectAllBanner');
+            selectAllSearchResultsBanner.style.display = "none";
+            selectAllRecordsBtn = true;
+            getAllRecords();
+        });
+        $(".coll-edit").click(function(e){
+            e.stopPropagation();
+            editCollName = e.target;
+            editCollName = editCollName.parentNode.innerText.trim();
+            newCollName = editCollName;
+            editCreatedUser = e.target;
+            e.target.parentNode.firstChild.remove();
+            e.target.nextElementSibling.style.visibility = "hidden";
+            var cancelEditCollName = e.target.previousElementSibling;
+            cancelEditCollName.style.display = "inline-block";
+            var saveEditCollNameBtn = cancelEditCollName.previousElementSibling;
+            var editInput = saveEditCollNameBtn.previousElementSibling;
+            editInput.style.display = "inline-block";
+            saveEditCollNameBtn.style.display = "inline-block";
+            e.target.style.display = "none";
+            editInput.value = editCollName;
+        });
+        $(".editCollName").click(function(e){
+            e.stopPropagation(); 
+        });
+        $(".editCollName").change(function(e){
+            e.stopPropagation();
+            newCollName = e.target.value;
+        });
+        $(".cancelEditCollName").click(function(e){
+            e.stopPropagation();
+            var loadCollectionsURL = "@(Url.Action("LoadCollections", "DocumentSearch"))";
+            $.ajax({
+                url: loadCollectionsURL,
+                method: 'GET',
+                dataType: 'html',
+                success: function (data) {
+                    window.location.href = loadCollectionsURL;
+                    $('#collectionPageContainer').css("display", "block");
+                    $("#selectAllBanner").css("display","none");
+                    var nav = document.getElementsByTagName('nav')[0];
+                    nav.style.display = "none";
+                    $('#collectionPage').html('');
+                    $('#collectionPage').html(data);
+                },
+                error: function (xhr, ajaxOptions, thrownError) {
+                    alert('Failed to retrieve',xhr, ajaxOptions, thrownError);
+                }  
+            });
+        });
+        $(".saveEditCollName").click(function(e){
+            e.stopPropagation();
+            var editCollectionNameURL = "@(Url.Action("EditCollectionName", "DocumentSearch"))";
+            var args = { "oldCollectionName":editCollName, "newCollectionName": newCollName, "createdBy": editCreatedUser.nextElementSibling.innerHTML };
+                $.ajax({
+                url: editCollectionNameURL,
+                data: args,
+                method: 'POST',
+                success: function () {
+                    var input = e.target.previousElementSibling;
+                    input.style.display = "none";
+                    e.target.parentNode.prepend(newCollName);
+                    var cancel = e.target.nextElementSibling;
+                    var editIcon = cancel.nextElementSibling;
+                    var user = editIcon.nextElementSibling;
+                    user.style.display = "inline-block";
+                    editIcon.style.display = "inline-block";
+                    cancel.style.display = "none";
+                    e.target.style.display = "none";
+                },
+                error: function (xhr, ajaxOptions, thrownError) {
+                    alert('Failed to retrieve', xhr, ajaxOptions, thrownError);
+                }
+            });
+        });
+          $("#exampleDataList").change(function (e) {
+            e.preventDefault();
+            if(e.target.value !== null && e.target.value !== ""){
+                 selectedCollName = e.target.value;
+            };
+            var a = e.target.nextElementSibling.children;
+            var usr; 
+            for(var i = 0; i < a.length; i++){ 
+                if(a[i].value == e.target.value){
+                    usr = a[i+1].innerHTML;
+                };
+            };
+            selectedCreatedUser = usr;
+            var loadGridByCollURL = "@(Url.Action("LoadGridByCollectionName", "DocumentSearch"))";
+            var args = { "collectionName": selectedCollName };
+            $.ajax({
+                url: loadGridByCollURL,
+                data: args,
+                method: 'POST',
+                dataType: 'html',
+                success: function (data) {
+                    $("#tableDiv").html('');
+                    $("#tableDiv").html(data);
+                   // $("#DT_load").dataTable();
+                    loadDataTable(data);
+                },
+                error: function (xhr, ajaxOptions, thrownError) {
+                    alert('No Table Found');
+                }
+            });
+        });
+        $(".selectedCollection").click(function (e) {
+            e.preventDefault();
+            var a = document.getElementsByClassName('sf-loader');
+            a[0].style.display = 'block';
+            selectedCollName = e.target.innerText.trim();
+            selectedCreatedUser = e.target.children[4].innerHTML;
+            //remove prvious active class
+            removePreviousSelect(selectedCollName);
+            $(e.target).addClass("active");
+            var loadGridByCollURL = "@(Url.Action("LoadGridByCollectionName", "DocumentSearch"))";
+            var args = { "collectionName": e.target.innerText.trim() };
+            $.ajax({
+                url: loadGridByCollURL,
+                data: args,
+                method: 'POST',
+                dataType: 'html',
+                success: function (data) {
+                    $("#tableDiv").html('');
+                    $("#tableDiv").html(data);
+                   // $("#DT_load").dataTable();
+                    loadDataTable(data);
+                     a[0].style.display = 'none';
+                },
+                error: function (xhr, ajaxOptions, thrownError) {
+                    alert('Failed to retrieve', xhr, ajaxOptions, thrownError);
+                     a[0].style.display = 'none';
+                }
+            });
+        });
+          function loadDataTable(data){
+              var downloadZip = document.getElementById('downloadZip');
+              var viewProperties = document.getElementById('viewProperties');
+              var actionBtn = document.getElementById('ddselected');
+            $("#DT_load").dataTable({
+                "sDom": 'T<"clear">BR<"clear">l<"clear">frtip',
+                buttons: [{
+                extend: 'excel',
+                width: '200px',
+                exportOptions: {
+                orthogonal: 'export',
+                columns: ':visible'
+                },     
+                customize: function (xlsx) {
+                var sheet = xlsx.xl.worksheets['sheet1.xml'];
+                var col = $('col', sheet);                  
+                $('row c[r^="B"]', sheet).each(function ( index, element) {
+                if (index !== 0) {                           
+                //change the type to `str` which is a formula
+                $(this).attr('t', 'str');
+                //append the concat formula
+                $(this).append('<f>' + 'HYPERLINK("'+ $('is t', this).text() +'")' + '</f>');
+                // (2.) change the type to `str` which is a formula
+                $(this).attr('t', 'str');
+                // (3.) underline
+                $(this).attr( 's', '4' );
+                //remove the inlineStr
+                $('is', this).remove();
+                }                       
+                });
+                }
+                },
+                {
+                    text: 'Select All On Page',
+                    action: function() {
+                        table.rows({
+                        page: 'current'
+                        }).select();
+                         actionBtn.style.display = "block";
+                        downloadZip.style.display = 'block';
+                        viewProperties.style.display = 'none';
+                    }
+                },
+                {
+                    text: 'selectAll',
+                    action: function(){
+                        table.rows({
+                        page: 'all'
+                        }).select();
+                         actionBtn.style.display = "block";
+                        downloadZip.style.display = 'block';
+                        viewProperties.style.display = 'none';  
+                    }
+                },{
+                    text: 'selectNone',
+                    action: function(){
+                        table.rows().deselect();
+                       actionBtn.style.display = "none";
+                    }
+                },
+                'colvis'
+                ],
+                language: {
+                search: "",
+                searchPlaceholder: "Filter – All Pages"
+                },
+                columns: defColumnView,
+                columnDefs: [ {
+                orderable: false,
+                className: 'select-checkbox',
+                targets:   0
+                } ],
+                select: {
+                style: 'multi',
+                selector: 'td:first-child',
+                items: 'row'
+                },
+                order: [
+                [1, 'asc']
+                ],
+                column: [{
+                data: "active",
+                render: function (data, type, row) {
+                if (type === 'display') {
+                return '<input type="checkbox" class="checkbox1 editor-active">';
+                }
+                return data;
+                },
+                className: "dt-body-center"
+                }],
+                stateSave: true,
+                retrieve: true,
+                lengthMenu: [10, 25, 50, 100, 500]
+            });
+        }
+        $(".fa-times-circle-o").click(function (e) {
+            e.stopPropagation();
+            collName = e.target;
+            createdUser = collName.previousElementSibling.textContent;
+            collName = collName.parentNode.innerText.trim();
+            $('#removeCollection').css('display', 'block');
+        });
+        $("#deleteCollection").click(function (e) {
+            e.preventDefault();
+            //Call delete Collection method
+            var deleteCollURL = "@(Url.Action("DeleteCollection", "DocumentSearch"))";
+            var arg = { "collectionName": collName, "createdBy": createdUser };
+            $.ajax({
+                url: deleteCollURL,
+                data: arg,
+                method: 'POST',
+                success: function () {
+                    var loadCollectionsURL = "@(Url.Action("LoadCollections", "DocumentSearch"))";
+                    $.ajax({
+                        url: loadCollectionsURL,
+                        method: 'GET',
+                        dataType: 'html',
+                        success: function (data) {
+                            window.location.href = loadCollectionsURL;
+                            $('#collectionPageContainer').css("display", "block");
+                            $("#selectAllBanner").css("display","none");
+                            var nav = document.getElementsByTagName('nav')[0];
+                            nav.style.display = "none";
+                            $('#tableDiv').html('');
+                            $('#tableDiv').html(data);
+                        },
+                        error: function (xhr, ajaxOptions, thrownError) {
+                            alert('Failed to retrieve',xhr, ajaxOptions, thrownError);
+                        }  
+                    });
+                    $('#removeCollection').css('display', 'none');
+                },
+                error: function (xhr, ajaxOptions, thrownError) {
+                    alert('Failed to retrieve', xhr, ajaxOptions, thrownError);
+                }
+            });
+            displaySuccessNotification();
+        });
+        $(".rc-cancel").click(function (e) {
+            e.preventDefault();
+            $('#removeCollection').css('display', 'none'); 
+        });
+        $(".rc-close").click(function (e) {
+            e.preventDefault();
+            $('#removeCollection').css('display', 'none'); 
+        });
+    });
+
+    </script>
+    @RenderSection("Scripts", required: false)
+
+</body>
+ @*  <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2021 - Astellas - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer> *@
+</html>
