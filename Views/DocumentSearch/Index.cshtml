@@ -1,0 +1,432 @@
+@model QVSearchPortal.Models.ListOfDocuments
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml"; 
+}
+<form method="POST" asp-action="Index" asp-controller="DocumentSearch" name="Form" id="form1">
+    <div class="row sf-first-form-row">
+        <div class="col-4 sf-saved-search saved=search" id="saved-search">
+            <div class="controls input-group">
+                <span class="input-group-addon">
+                    <button id="newSearchBtn" class="glyphicon glyphicon-plus"> + </button>
+                </span>
+                <input name="cname" pattern="[A-Za-z]{3}" title="Search name required" class="form-control"
+                    id="newSavedSearch" placeholder="New Saved Search" type="text">
+                <span class="input-group-addon">
+                    <button type="submit" id="addSearch" class="glyphicon glyphicon-plus btn-success">
+                        &#8680;
+                    </button>
+                </span>
+                <select class="form-control savedSearches" id="savedSearches">
+                    <option id="cvalue" name="cvalue" class="selectedSearch" value="Saved Search"></option>
+                    <option class="sf-option-label-disabled" selected disabled>Saved Search</option>
+                </select>
+            </div>
+            <div id="saved-search-alert"></div>
+        </div>
+        <div class="col-5 sf-saved-full-text-search">
+            <input type="text" id="appendedInputButton" asp-for="InputSearchText" name="InputSearchText"
+                class="form-control sf-input-search-field" placeholder="Full text search" aria-label="Full text search"
+                aria-describedby="searchBtn">
+            <button class="btn input-group-append input-group-text sf-search-btn" id="searchBtn">Search</button>
+        </div>
+    </div>
+    <div class="sf-card card mt-3 mb-3 pt-3 pb-5 pl-3 pr-3">
+        <div class="row sf-first-row">
+            <div id="chipsWrapper" class="col sf-group">
+                <label asp-for="InputDocument.InputDocumentName">
+                    <input id="selectedChipToAdd" class="sf-datalist" type="text" placeholder="Document Name" />
+                    <input id="InputDocument_InputDocumentName" name="InputDocument.InputDocumentName" asp-for="InputDocument.InputDocumentName" style="display:none;" />
+                </label>
+                <span class="input-group-btn">
+                    <button id="addChipBtn" class="btn btn-success btn-default btn-sm sf-add-chip-btn"
+                        type="button">Add</button>
+                </span>
+                <div id="chipsDisplayed" class="sf-chips-displayed"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <p id="docNameHelperText" class="sf-helper-text"></p>
+            </div>
+        </div>
+        <div class="row sf-row mt-4">
+
+            <div class="col sf-group">
+                <input class="sf-input" name="InputDocument.InputDocumentTitle"
+                    asp-for="InputDocument.InputDocumentTitle" />
+
+                <label class="sf-form-label" asp-for="InputDocument.InputDocumentTitle"></label>
+            </div>
+            <div class="col sf-group">
+                <select asp-items="@Model.InputDocument.Systems" name="InputDocument.InputSystemName"
+                    asp-for="InputDocument.InputSystemName" class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>System name</option>-->
+                    @if (Model.InputDocument.InputSystemName != null)
+                    {
+                        <option selected>@Model.InputDocument.InputSystemName</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputSystemName"></label>
+            </div>
+            <div class="col sf-group">
+                <!--  <label asp-for="InputDocument.InputProjectName"></label>-->
+                <select name="InputDocument.InputProjectName" asp-for="InputDocument.InputProjectName"
+                    class="sf-input custom-select" asp-items="@Model.InputDocument.Projects" disabled>
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Project name</option>-->
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputProjectName"></label>
+            </div>
+        </div>
+        <div class="row sf-row mt-4">
+            <div class="col sf-group">
+
+                <select asp-items="@Model.InputDocument.OwningCodes" name="InputDocument.InputOwningCode"
+                    asp-for="InputDocument.InputOwningCode" class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Owning code</option>-->
+                    @if (Model.InputDocument.InputOwningCode != null)
+                    {
+                        <option selected>@Model.InputDocument.InputOwningCode</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputOwningCode"></label>
+            </div>
+            <div class="col sf-group">
+
+                <select name="InputDocument.InputStatus" asp-for="InputDocument.InputStatus"
+                    class="sf-input custom-select">
+                    <option value="Approved">Approved</option>
+                    <option value="Effective" selected>Effective</option>
+                    <option value="Issued">Issued</option>
+                    <option value="All">All</option>
+                </select>
+
+                <div class="sf-date-label">
+                    <label asp-for="InputDocument.InputStatus" class="sf-dte-label sf-default-selected-label"></label>
+                </div>
+            </div>
+            <div class="col sf-group">
+
+                <select asp-items="@Model.InputDocument.DocumentTypes" name="InputDocument.InputDocType"
+                    asp-for="InputDocument.InputDocType" class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Document Type</option>-->
+                    @if (Model.InputDocument.InputDocType != null)
+                    {
+                        <option selected>@Model.InputDocument.InputDocType</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputDocType"></label>
+            </div>
+            <div class="col sf-group">
+                <select id="InputDocument_InputDocSubType" asp-items="@Model.InputDocument.DocumentSubTypes" name="InputDocument.InputDocSubType" asp-for="InputDocument.InputDocSubType" class="selectpicker sf-input custom-select" multiple data-live-search="true" disabled>
+                @if (Model.InputDocument.InputDocSubType != null)
+                {
+                    <option class="opt" selected>@Model.InputDocument.InputDocSubType</option>
+                }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputDocSubType">Document sub type</label>
+                <script>
+                    $('#InputDocument_InputDocSubType').selectpicker();
+                </script>
+            </div>
+        </div>
+        <div class="row sf-row mt-4">
+            <div class="col sf-group">
+
+                <select name="InputDocument.InputOwningLocation" asp-for="InputDocument.InputOwningLocation"
+                    class="sf-input custom-select" asp-items="@Model.InputDocument.OwningLocations">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Owning location</option>-->
+                    @if (Model.InputDocument.InputOwningLocation != null)
+                    {
+                        <option selected>@Model.InputDocument.InputOwningLocation</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputOwningLocation"></label>
+            </div>
+            <div class="col sf-group">
+
+                <select name="InputDocument.InputGroup" asp-for="InputDocument.InputGroup"
+                    class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Group</option>-->
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputGroup"></label>
+            </div>
+            <div class="col sf-group">
+
+                <select name="InputDocument.InputSubGroup" asp-for="InputDocument.InputSubGroup"
+                    class="sf-input custom-select" disabled>
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Sub Group</option>-->
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputSubGroup"></label>
+            </div>
+
+        </div>
+        <div class="row sf-row mt-4">
+            <div class="col sf-group">
+
+                <select name="InputDocument.InputOwningDivision" asp-for="InputDocument.InputOwningDivision"
+                    class="sf-input custom-select" asp-items="@Model.InputDocument.InputOwningDivisions">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Owning Division</option>-->
+                    @if (Model.InputDocument.InputOwningDivision != null)
+                    {
+                        <option selected>@Model.InputDocument.InputOwningDivision</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputOwningDivision"></label>
+            </div>
+            <div class="col sf-group">
+
+                <select placeholder="OwningSubDivision" name="InputDocument.InputOwningSubDivision"
+                    asp-for="InputDocument.InputOwningSubDivision" class="sf-input custom-select" disabled>
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Owning Sub Division</option>-->
+                    @if (Model.InputDocument.InputOwningSubDivision != null)
+                    {
+                        <option class="opt" selected>@Model.InputDocument.InputOwningSubDivision</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputOwningSubDivision"></label>
+            </div>
+            <div class="col sf-group">
+
+                <select asp-items="@Model.InputDocument.Products" name="InputDocument.InputProduct"
+                    asp-for="InputDocument.InputProduct" class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Product</option>-->
+                    @if (Model.InputDocument.InputProduct != null)
+                    {
+                        <option selected>@Model.InputDocument.InputProduct</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputProduct"></label>
+            </div>
+            <div class="col sf-group">
+
+                <select asp-items="@Model.InputDocument.Owners" name="InputDocument.InputOwner"
+                    asp-for="InputDocument.InputOwner" class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Owner</option>-->
+                    @if (Model.InputDocument.InputOwner != null)
+                    {
+                        <option selected>@Model.InputDocument.InputOwner</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputOwner"></label>
+            </div>
+        </div>
+        <div class="row sf-row mt-4">
+            <div id="chipsWrapper" class="col sf-group">
+                <label style="display:none;" asp-items="@Model.InputDocument.GeoScopes" class="sf-form-label" asp-for="InputDocument.GeoScopes">    </label>
+                <input list="geoscopes" id="selectedGeoScopeChipToAdd" class="sf-datalist" type="search" placeholder="Geo Scopes" />
+                <input id="InputDocument_InputGeoScopes" name="InputDocument.InputGeoScopes" style="display:none;" asp-items="@Model.InputDocument.GeoScopes" asp-for="InputDocument.InputGeoScopes"/>
+               <datalist list="geoscopes" runat="server" id="geoscopes" asp-items="@Model.InputDocument.GeoScopes" name="InputDocument.InputGeoScopes" asp-for="InputDocument.InputGeoScopes">
+                @foreach(var item in Model.InputDocument.GeoScopes)
+                {
+                <option>@item.Text</option>
+                }
+                </datalist>
+                <span class="input-group-btn">
+                    <button id="addGeoScopeChipBtn" class="btn btn-success btn-default btn-sm sf-add-chip-btn" type="button">Add</button>
+                </span>
+
+                <div id="geoScopeChipsDisplayed" class="sf-helper-text sf-chips-displayed"></div>
+
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <p id="geoScopeHelperText" class="sf-helper-text"></p>
+            </div>
+        </div>
+        <div>
+            <div class="sf-btn-center">
+                <button id="displayFields" class="btn btn-primary sf-expand-btn">More Fields</button>
+            </div>
+        </div>
+        <div class="row sf-more sf-hidden-fields mt-4">
+            <div class="col sf-group">
+                <input class="sf-input" name="InputDocument.InputDocumentNumber"
+                    asp-for="InputDocument.InputDocumentNumber" />
+
+                <label class="sf-form-label" asp-for="InputDocument.InputDocumentNumber"></label>
+            </div>
+            <div class="col sf-group">
+                <input class="sf-input" id="InputDocument_InputAlternativeReference" type="text"
+                    name="InputDocument.InputAlternativeReference" asp-for="InputDocument.InputAlternativeReference" />
+
+
+                <label class="sf-form-label" asp-for="InputDocument.InputAlternativeReference"></label>
+
+            </div>
+            <div class="col sf-group">
+                <input class="sf-input" type="text" name="InputDocument.InputPreviousDocument"
+                    asp-for="InputDocument.InputPreviousDocument" />
+
+
+                <label class="sf-form-label" asp-for="InputDocument.InputPreviousDocument"></label>
+            </div>
+            <div class="col sf-group">
+                <!--<label asp-for="InputDocument.InputLanguage"></label>-->
+                <select asp-items="@Model.InputDocument.Languages" name="InputDocument.InputLanguage"
+                    asp-for="InputDocument.InputLanguage" class="sf-input custom-select">
+                    <!--<option class="sf-option-label" value="" disabled selected hidden>Language</option>-->
+                    @if (Model.InputDocument.InputLanguage != null)
+                    {
+                        <option selected>@Model.InputDocument.InputLanguage</option>
+                    }
+                </select>
+                <label class="sf-form-label" asp-for="InputDocument.InputLanguage"></label>
+            </div>
+        </div>
+        <div class="row sf-more sf-hidden-fields mt-4">
+            <div class="col sf-group sf-date-col-left">
+                <div class="input-group date" data-provide="datepicker">
+                    <!--<label asp-for="InputDocument.InputApprovedStart" class="control-label half-width"></label>-->
+                    <div class="sf-date-label">
+                        <label asp-for="InputDocument.InputApprovedStart"
+                            class="sf-dte-label control-label half-width"></label>
+
+                    </div>
+                    <input value="" name="InputDocument.InputApprovedStart" asp-for="InputDocument.InputApprovedStart"
+                        type="date"
+                        class="sf-input-date-left form-control input-sm noTypingDatepicker smaller round hasDatepicker">
+                    <span class="input-group-addon">
+                        <span class="glyphicon glyphicon-remove clearFrom" data-bind="click: clearFrom"></span>
+                    </span>
+                </div>
+                <span class="formsupport-date-help-block help-block" style="display: none;">Approved Date From</span>
+            </div>
+            <div class="col sf-group sf-date-col-right">
+                <div class="input-group">
+                    <!--<label asp-for="InputDocument.InputApprovedEnd" class="control-label half-width padding-top">
+                    </label>-->
+                    <div class="sf-date-label">
+                        <label asp-for="InputDocument.InputApprovedEnd"
+                            class="sf-dte-label control-label half-width padding-top">
+                        </label>
+                    </div>
+                    <input value="" name="InputDocument.InputApprovedEnd" asp-for="InputDocument.InputApprovedEnd"
+                        type="date"
+                        class="sf-input-date-right form-control input-sm noTypingDatepicker smaller round hasDatepicker">
+                    <span class="input-group-addon">
+                        <span class="glyphicon glyphicon-remove clearTo" data-bind="click: clearTo"></span>
+                    </span>
+                </div>
+                <span class="formsupport-date-help-block help-block" style="display: none;">Approved Date To</span>
+            </div>
+            <div class="col sf-group sf-date-col-left">
+                <div class="input-group">
+                    <!-- <label asp-for="InputDocument.InputEffectiveStart" class="control-label half-width"></label>-->
+                    <div class="sf-date-label">
+                        @*<span class="sf-dte-label"> </span>*@
+                        <label asp-for="InputDocument.InputEffectiveStart"
+                            class="sf-dte-label control-label half-width sf-dte-label"></label>
+                    </div>
+                    <input value="" name="InputDocument.InputEffectiveStart" asp-for="InputDocument.InputEffectiveStart"
+                        type="date"
+                        class="sf-input-date-left form-control input-sm noTypingDatepicker smaller round hasDatepicker">
+                    <span class="input-group-addon">
+                        <span class="glyphicon glyphicon-remove clearFrom" data-bind="click: clearFrom"></span>
+                    </span>
+                </div>
+                <span class="formsupport-date-help-block help-block" style="display: none;">Document Effective Date
+                    From</span>
+            </div>
+            <div class="col sf-group sf-date-col-right">
+                <div class="input-group">
+                    <!--<label asp-for="InputDocument.InputEffectiveEnd" class="control-label half-width padding-top">
+                    </label>-->
+                    <div class="sf-date-label">
+                        <label asp-for="InputDocument.InputEffectiveEnd"
+                            class="sf-dte-label control-label half-width padding-top">
+                        </label>
+                    </div>
+                    <input value="" name="InputDocument.InputEffectiveEnd" asp-for="InputDocument.InputEffectiveEnd"
+                        type="date"
+                        class="sf-input-date-right form-control input-sm noTypingDatepicker smaller round hasDatepicker">
+                    <span class="input-group-addon">
+                        <span class="glyphicon glyphicon-remove clearTo" data-bind="click: clearTo"></span>
+                    </span>
+                </div>
+                <span class="formsupport-date-help-block help-block"
+                    data-bind="text: displayFormat, visible: canTypeInBox()" style="display: none;">Document Effective
+                    Date To</span>
+            </div>
+        </div>
+        <div class="row sf-more sf-hidden-fields mt-4">
+            <div class="col sf-group sf-date-col-left">
+                <div class="input-group" data-provide="datepicker">
+                    <div class="sf-date-label">
+                        <label class="sf-dte-label" asp-for="InputDocument.InputIssuedStart"></label>
+
+                    </div>
+                    <input value=""
+                        class="sf-input-date-left form-control input-sm noTypingDatepicker smaller round hasDatepicker"
+                        type="date" name="InputDocument.InputIssuedStart" asp-for="InputDocument.InputIssuedStart" />
+                </div>
+            </div>
+            <div class="col sf-group sf-date-col-right">
+                <div class="input-group" data-provide="datepicker">
+                    <div class="sf-date-label">
+                        <label class="sf-dte-label" asp-for="InputDocument.InputIssuedEnd"></label>
+
+                    </div>
+                    <input value=""
+                        class="sf-input-date-right form-control input-sm noTypingDatepicker smaller round hasDatepicker"
+                        type="date" name="InputDocument.InputIssuedEnd" asp-for="InputDocument.InputIssuedEnd" />
+
+                </div>
+            </div>
+            <div class="col sf-group sf-date-col-left">
+                <div class="input-group date" data-provide="datepicker">
+                    <!--<label asp-for="InputDocument.InputReviewStart" class="control-label half-width"></label>-->
+                    <div class="sf-date-label">
+                        <label asp-for="InputDocument.InputReviewStart" class="sf-dte-label"></label>
+                    </div>
+                    <input value="" name="InputDocument.InputReviewStart" asp-for="InputDocument.InputReviewStart"
+                        type="date"
+                        class="sf-input-date-left form-control input-sm noTypingDatepicker smaller round hasDatepicker">
+                    <span class="input-group-addon">
+                        <span class="glyphicon glyphicon-remove clearFrom" data-bind="click: clearFrom"></span>
+                    </span>
+                </div>
+                <span class="formsupport-date-help-block help-block" style="display: none;">Periodic Review Date
+                    From</span>
+            </div>
+            <div class="col sf-group sf-date-col-right">
+                <div class="input-group date" data-provide="datepicker">
+                    <!--<label asp-for="InputDocument.InputReviewEnd" class="control-label half-width padding-top">
+                    </label>-->
+                    <div class="sf-date-label">
+                        <label asp-for="InputDocument.InputReviewEnd" class="sf-dte-label"></label>
+                    </div>
+                    <input value="" name="InputDocument.InputReviewEnd" asp-for="InputDocument.InputReviewEnd"
+                        type="date"
+                        class="sf-input-date-right form-control input-sm noTypingDatepicker smaller round hasDatepicker">
+                    <div class="input-group-addon">
+                        <span class="glyphicon glyphicon-remove clearTo" data-bind="click: clearTo"></span>
+                    </div>
+                </div>
+                <span class="formsupport-date-help-block help-block" style="display: none;">
+                    Periodic Review Date To
+                </span>
+            </div>
+        </div>
+    </div>
+    <input type="submit" id="btnSearch" value="Search" name="B1" class="sf-main-btn">
+    <input type="reset" value="Reset" id="B2" class="sf-main-btn">
+</form>
+<div class="sf-loader-wrapper">
+    <div class="spinner-border text-danger sf-loader"></div>
+</div>
+<div id="tableDiv">
+</div>
+
+@section Scripts{
+<script type="text/javascript">
+    var table;
+    var loadGridURL = "@(Url.Action("LoadGrid", "DocumentSearch"))";
+    var loadProjectsURL = "@(Url.Action("LoadProjects", "DocumentSearch"))";
+    var getOwningSubDivisionsURL = "@(Url.Action("GetOwningSubDivisions", "DocumentSearch"))";
+    var getDocumentSubTypesURL = "@(Url.Action("GetDocumentSubTypes", "DocumentSearch"))";
+    var getDocumentGroupsURL = "@(Url.Action("GetDocumentGroups", "DocumentSearch"))";
+    var getDocumentSubGroupsURL = "@(Url.Action("GetDocumentSubGroups", "DocumentSearch"))";
+    var ckie = '';
+</script>
+}
