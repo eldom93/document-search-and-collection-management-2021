@@ -1,0 +1,153 @@
+
+.tp-search-container {
+    box-sizing: border-box;
+    font-family: 'Roboto';
+    margin: 30px auto 0;
+    display: block;
+    background: #FFF;
+    padding: 10px 50px 50px;
+}
+
+/* form starting stylings ------------------------------- */
+.sf-group {
+    position: relative;
+    /*margin-bottom: 45px;*/
+}
+
+.sf-input {
+    font-size: 18px;
+    /*padding: 10px 10px 10px 5px;*/
+    padding-bottom: 10px;
+    display: block;
+    width: 100%;
+    /*border: none;
+	border-bottom: 1px solid #757575;*/
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+    .sf-input:focus {
+        outline: none;
+        border: 1px solid firebrick;
+        border-radius: 5px;
+    }
+
+/* LABEL ======================================= */
+.sf-form-label {
+    color: rgba(0,0,0,.60);
+    font-size: 1rem;
+    font-weight: normal;
+    position: absolute;
+    pointer-events: none;
+    top: 10px;
+    margin-left: 10px;
+    padding-left: 3px;
+    padding-right: 3px;
+    background-color: transparent;
+    transition: 0.2s ease all;
+    -moz-transition: 0.2s ease all;
+    -webkit-transition: 0.2s ease all;
+}
+select:disabled + label {
+    color: rgba(0,0,0,.38);
+}
+/* active state */
+.sf-input:focus ~ .sf-form-label {
+    top: -10px;
+    font-size: .825rem;
+    color: firebrick;
+    background-color: white;
+}
+
+/* BOTTOM BARS ================================= */
+.sf-bar {
+    position: relative;
+    display: block;
+    /*width: 300px;*/
+}
+
+    .sf-bar:before, .sf-bar:after {
+        content: '';
+        height: 2px;
+        width: 0;
+        /*bottom: 1px;*/
+        position: absolute;
+        background: firebrick;
+        transition: 0.2s ease all;
+        -moz-transition: 0.2s ease all;
+        -webkit-transition: 0.2s ease all;
+    }
+
+    .sf-bar:before {
+        left: 50%;
+    }
+
+    .sf-bar:after {
+        right: 50%;
+    }
+
+/* active state */
+.sf-input:focus ~ .sf-bar:before, .sf-input:focus ~ .sf-bar:after {
+    width: 50%;
+}
+
+/* HIGHLIGHTER ================================== */
+.sf-highlight {
+    position: absolute;
+    height: 60%;
+    /*width: 100px;*/
+    top: 25%;
+    left: 0;
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+/* active state */
+.sf-input:focus ~ .sf-highlight {
+    -webkit-animation: inputHighlighter 0.3s ease;
+    -moz-animation: inputHighlighter 0.3s ease;
+    animation: inputHighlighter 0.3s ease;
+}
+
+.sf-row {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ANIMATIONS ================ */
+@-webkit-keyframes inputHighlighter {
+    from {
+        background: firebrick;
+    }
+
+    to {
+        width: 0;
+        background: transparent;
+    }
+}
+
+@-moz-keyframes inputHighlighter {
+    from {
+        background: firebrick;
+    }
+
+    to {
+        width: 0;
+        background: transparent;
+    }
+}
+
+@keyframes inputHighlighter {
+    from {
+        background: firebrick;
+    }
+
+    to {
+        width: 0;
+        background: transparent;
+    }
+}
