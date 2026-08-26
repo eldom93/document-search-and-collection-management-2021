@@ -310,6 +310,7 @@ $(document).ready(function () {
             "InputDocument.InputProduct": form['InputDocument.InputProduct'].value,
             "InputDocument.InputOwner": form['InputDocument.InputOwner'].value,
             "InputDocument.InputAlternativeReference": form['InputDocument.InputAlternativeReference'].value,
+            "InputDocument.InputCauseNumber": form['InputDocument.InputCauseNumber'].value,
             "InputDocument.InputPreviousDocument": form['InputDocument.InputPreviousDocument'].value,
             "InputDocument.InputLanguage": form['InputDocument.InputLanguage'].value,
             "InputDocument.InputApprovedStart": form['InputDocument.InputApprovedStart'].value,
@@ -349,7 +350,8 @@ $(document).ready(function () {
             "26": vals[26],
             "27": vals[27],
             "28": vals[28],
-            "29": vals[29]
+            "29": vals[29],
+            "30": vals[30]
         }));
         return true;
     };
@@ -461,6 +463,7 @@ $(document).ready(function () {
             var inputProductField = document.getElementById('InputDocument_InputProduct');
             var inputOwnerField = document.getElementById('InputDocument_InputOwner');
             var inputAlternativeReferenceField = document.getElementById('InputDocument_InputAlternativeReference');
+            var inputCauseNumberField = document.getElementById('InputDocument_InputCauseNumber');
             var inputPreviousDocumentField = document.getElementById('InputDocument_InputPreviousDocument');
             var inputLanguageField = document.getElementById('InputDocument_InputLanguage');
             var inputApprovedStartField = document.getElementById('InputDocument_InputApprovedStart');
@@ -511,6 +514,7 @@ $(document).ready(function () {
             inputOwningLocationField.value = ckie['InputDocument.InputOwningLocation'];
             inputOwnerField.value = ckie['InputDocument.InputOwner'];
             inputAlternativeReferenceField.value = ckie['InputDocument.InputAlternativeReference'];
+            inputCauseNumberField.value = ckie['InputDocument.InputCauseNumber'];
             inputPreviousDocumentField.value = ckie['InputDocument.InputPreviousDocument'];
             inputLanguageField.value = ckie['InputDocument.InputLanguage'];
             inputApprovedStartField.value = ckie['InputDocument.InputApprovedStart'];

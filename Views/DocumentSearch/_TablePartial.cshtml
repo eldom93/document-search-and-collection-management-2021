@@ -217,7 +217,7 @@
                         <input class="tp-toggle-vis" data-column="26" type="checkbox" />
                         <span class="tp-slider tp-round"></span>
                         <span class="tp-label">@Html.DisplayNameFor(model =>
-                        model.OutputDocuments.FirstOrDefault().VersionNumber)</span>
+                        model.OutputDocuments.FirstOrDefault().CauseNumber)</span>
                     </label>
                 </li>
                 <li class="dropdown-item">
@@ -225,12 +225,20 @@
                         <input class="tp-toggle-vis" data-column="27" type="checkbox" />
                         <span class="tp-slider tp-round"></span>
                         <span class="tp-label">@Html.DisplayNameFor(model =>
+                        model.OutputDocuments.FirstOrDefault().VersionNumber)</span>
+                    </label>
+                </li>
+                <li class="dropdown-item">
+                    <label class="tp-switch">
+                        <input class="tp-toggle-vis" data-column="28" type="checkbox" />
+                        <span class="tp-slider tp-round"></span>
+                        <span class="tp-label">@Html.DisplayNameFor(model =>
                         model.OutputDocuments.FirstOrDefault().Owner)</span>
                     </label>
                 </li>
                 <li class="sf-hidden-value">
                     <label class="tp-switch">
-                        <input class="tp-toggle-vis" data-column="28" type="checkbox" />
+                        <input class="tp-toggle-vis" data-column="29" type="checkbox" />
                         <span class="tp-slider tp-round">@Html.DisplayNameFor(model =>
                         model.OutputDocuments.FirstOrDefault().GeoScopes)</span>
                         <span class="tp-label"></span>
@@ -238,7 +246,7 @@
                 </li>
                 <li class="sf-hidden-value">
                     <label class="tp-switch">
-                        <input class="tp-toggle-vis" data-column="29" type="checkbox" />
+                        <input class="tp-toggle-vis" data-column="30" type="checkbox" />
                         <span class="tp-slider tp-round"></span>
                         <span class="tp-label">@Html.DisplayNameFor(model =>
                         model.OutputDocuments.FirstOrDefault().Path)</span>
@@ -346,6 +354,9 @@
                         <label>@Html.DisplayNameFor(model =>
                         model.OutputDocuments.FirstOrDefault().AlternativeReferenceNumber)</label>
                         <input class="form-control details" type="text" disabled value="" />
+                        <label>@Html.DisplayNameFor(model =>
+                        model.OutputDocuments.FirstOrDefault().CauseNumber)</label>
+                        <input class="form-control details" type="text" disabled value="" />
                         <label>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().VersionNumber)</label>
                         <input class="form-control details" type="text" disabled value="" />
                         <label>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().Owner)</label>
@@ -392,6 +403,7 @@
                 <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().PeriodicreviewDate)</th>
                 <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().DocumentNumber)</th>
                 <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().AlternativeReferenceNumber)</th>
+                <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().CauseNumber)</th>
                 <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().VersionNumber)</th>
                 <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().Owner)</th>
                 <th>@Html.DisplayNameFor(model => model.OutputDocuments.FirstOrDefault().GeoScopes)</th>
@@ -428,6 +440,7 @@
                     <td>@Html.DisplayFor(modelItem => item.PeriodicreviewDate)</td>
                     <td>@Html.DisplayFor(modelItem => item.DocumentNumber)</td>
                     <td>@Html.DisplayFor(modelItem => item.AlternativeReferenceNumber)</td>
+                    <td>@Html.DisplayFor(modelItem => item.CauseNumber)</td>
                     <td>@Html.DisplayFor(modelItem => item.VersionNumber) </td>
                     <td>@Html.DisplayFor(modelItem => item.Owner)</td>
                     <td>@Html.DisplayFor(modelItem => item.GeoScopes)</td>
