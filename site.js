@@ -102,6 +102,9 @@
 		},
 		{
 			"visible": false
+		},
+		{
+			"visible": false
 		}
 	];
 	//column resizing 
@@ -117,7 +120,7 @@
 		} else {
 			for (var i = 0; i < selectedRowList.length; i++) {
 				//if col is added change this
-				pathList.push(selectedRowList[i][30]);
+				pathList.push(selectedRowList[i][31]);
 			};
 			console.log(pathList);
 			documentsSelected = pathList;

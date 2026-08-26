@@ -311,6 +311,7 @@ $(document).ready(function () {
             "InputDocument.InputOwner": form['InputDocument.InputOwner'].value,
             "InputDocument.InputAlternativeReference": form['InputDocument.InputAlternativeReference'].value,
             "InputDocument.InputCauseNumber": form['InputDocument.InputCauseNumber'].value,
+            "InputDocument.InputPOService": form['InputDocument.InputPOService'].value,
             "InputDocument.InputPreviousDocument": form['InputDocument.InputPreviousDocument'].value,
             "InputDocument.InputLanguage": form['InputDocument.InputLanguage'].value,
             "InputDocument.InputApprovedStart": form['InputDocument.InputApprovedStart'].value,
@@ -351,7 +352,8 @@ $(document).ready(function () {
             "27": vals[27],
             "28": vals[28],
             "29": vals[29],
-            "30": vals[30]
+            "30": vals[30],
+            "31": vals[31]
         }));
         return true;
     };
@@ -464,6 +466,7 @@ $(document).ready(function () {
             var inputOwnerField = document.getElementById('InputDocument_InputOwner');
             var inputAlternativeReferenceField = document.getElementById('InputDocument_InputAlternativeReference');
             var inputCauseNumberField = document.getElementById('InputDocument_InputCauseNumber');
+            var inputPOServiceField = document.getElementById('InputDocument_InputPOService');
             var inputPreviousDocumentField = document.getElementById('InputDocument_InputPreviousDocument');
             var inputLanguageField = document.getElementById('InputDocument_InputLanguage');
             var inputApprovedStartField = document.getElementById('InputDocument_InputApprovedStart');
@@ -515,6 +518,7 @@ $(document).ready(function () {
             inputOwnerField.value = ckie['InputDocument.InputOwner'];
             inputAlternativeReferenceField.value = ckie['InputDocument.InputAlternativeReference'];
             inputCauseNumberField.value = ckie['InputDocument.InputCauseNumber'];
+            inputPOServiceField.value = ckie['InputDocument.InputPOService'];
             inputPreviousDocumentField.value = ckie['InputDocument.InputPreviousDocument'];
             inputLanguageField.value = ckie['InputDocument.InputLanguage'];
             inputApprovedStartField.value = ckie['InputDocument.InputApprovedStart'];

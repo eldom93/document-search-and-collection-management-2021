@@ -369,6 +369,7 @@ for (var j = 0; j < listOfOptionValues.length; j++){
             "InputDocument.InputGeoScopes": form['InputDocument.InputGeoScopes'].value,
 			"InputDocument.InputAlternativeReference": form['InputDocument.InputAlternativeReference'].value,
 			"InputDocument.InputCauseNumber": form['InputDocument.InputCauseNumber'].value,
+			"InputDocument.InputPOService": form['InputDocument.InputPOService'].value,
 			"InputDocument.InputPreviousDocument": form['InputDocument.InputPreviousDocument'].value,
 			"InputDocument.InputLanguage": form['InputDocument.InputLanguage'].value,
 			"InputDocument.InputApprovedStart": form['InputDocument.InputApprovedStart'].value,
@@ -409,7 +410,8 @@ for (var j = 0; j < listOfOptionValues.length; j++){
             "27":vals[27],
             "28":vals[28],
             "29":vals[29],
-            "30":vals[30]
+            "30":vals[30],
+            "31":vals[31]
 		}));
 		return true;
 	};
@@ -541,6 +543,7 @@ for (var j = 0; j < listOfOptionValues.length; j++){
             var inputGeoScopesField = document.getElementById('InputDocument_InputGeoScopes');
             var inputAlternativeReferenceField = document.getElementById('InputDocument_InputAlternativeReference');
             var inputCauseNumberField = document.getElementById('InputDocument_InputCauseNumber');
+            var inputPOServiceField = document.getElementById('InputDocument_InputPOService');
             var inputPreviousDocumentField = document.getElementById('InputDocument_InputPreviousDocument');
             var inputLanguageField = document.getElementById('InputDocument_InputLanguage');
             var inputApprovedStartField = document.getElementById('InputDocument_InputApprovedStart');
@@ -600,6 +603,7 @@ for (var j = 0; j < listOfOptionValues.length; j++){
             $('#InputDocument_InputOwner').trigger('change');
             inputAlternativeReferenceField.value = ckie['InputDocument.InputAlternativeReference'];
             inputCauseNumberField.value = ckie['InputDocument.InputCauseNumber'];
+            inputPOServiceField.value = ckie['InputDocument.InputPOService'];
             inputPreviousDocumentField.value = ckie['InputDocument.InputPreviousDocument'];
             inputLanguageField.value = ckie['InputDocument.InputLanguage'];
             $('#InputDocument_InputLanguage').trigger('change');
