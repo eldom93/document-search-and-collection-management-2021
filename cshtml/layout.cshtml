@@ -142,7 +142,7 @@
             //get list of all paths for download all to zip
             listOfAllPaths = [];
             for (var l = 1; l < allRows.context[0].aoData.length; l++) {
-                listOfAllPaths.push(allRows.context[0].aoData[l]._aData[29]);
+                listOfAllPaths.push(allRows.context[0].aoData[l]._aData[31]);
             };
             listOfAllRowsOfData = [];
             for (var j = 1; j < allRows.context[0].aoData.length; j++) {
@@ -176,7 +176,7 @@
             } else {
                 for (var i = 0; i < selectedRowList.length; i++) {
                     //if col is added change this
-                    pathList.push(selectedRowList[i][29]);
+                    pathList.push(selectedRowList[i][31]);
                 };
                 documentsSelected = pathList;
             };
@@ -265,6 +265,12 @@
 		},
 		{
 			"visible": true
+		},
+		{
+			"visible": false
+		},
+		{
+			"visible": false
 		},
 		{
 			"visible": false
