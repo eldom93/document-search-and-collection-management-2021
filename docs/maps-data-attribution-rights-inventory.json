@@ -1,0 +1,3220 @@
+{
+  "title": "Apple Maps Data Attribution and Licensing — Provider Inventory",
+  "acknowledgement_revision": "2026-08-13",
+  "disclaimer": "Licensing analysis for research/engineering guidance, not legal advice. Attribution is not a reuse license.",
+  "general_providers": [
+    {
+      "Provider / credited entity": "OpenStreetMap contributors",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**Open – ODbL**",
+      "Reuse implication": "Source-direct; attribution + ODbL/share-alike",
+      "Source": "A0, OSM"
+    },
+    {
+      "Provider / credited entity": "TomTom",
+      "Apple-attributed data or role": "Traffic incidents",
+      "License/status in notice": "**Explicitly proprietary**; copyright/database/IP rights",
+      "Reuse implication": "Separate commercial license",
+      "Source": "A0, TT"
+    },
+    {
+      "Provider / credited entity": "Actonia Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Acxiom",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "© 2015; unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ambita",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Norwegian Mapping Authority / Kartverket",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec. in Apple notice",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Geovekst",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Norwegian municipalities, unnamed",
+      "Apple-attributed data or role": "Map data jointly with Ambita/Kartverket/Geovekst",
+      "License/status in notice": "Unspecified",
+      "Reuse implication": "Check exact municipality/source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ancestry.com Operations Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Andes",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "© 2026; unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Australian Government",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check particular dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Australian Government Dept. of Agriculture, Water and the Environment",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**Open – CC BY 3.0 AU**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Autopass Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Başarsoft",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Bookatable by Michelin",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Booking.com",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Boston Children’s Hospital",
+      "Apple-attributed data or role": "Vaccine/location business-listing data",
+      "License/status in notice": "**All rights reserved**",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "VaccineFinder.org",
+      "Apple-attributed data or role": "Vaccine/location business-listing data",
+      "License/status in notice": "**All rights reserved**",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "BreezoMeter",
+      "Apple-attributed data or role": "Air quality; fire polygons",
+      "License/status in notice": "©/license not stated",
+      "Reuse implication": "Separate permission unless upstream terms say otherwise",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "British Columbia public-sector information, dataset/provider unspecified",
+      "Apple-attributed data or role": "Unspecified information",
+      "License/status in notice": "**Open Government Licence – BC**",
+      "Reuse implication": "Source-direct once dataset identified",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "State of California / CAL FIRE",
+      "Apple-attributed data or role": "Fire advisories",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check official fire-data terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "California State Parks",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Government of Canada public-sector information, dataset unspecified",
+      "Apple-attributed data or role": "Unspecified information",
+      "License/status in notice": "**Open Government Licence – Canada**",
+      "Reuse implication": "Source-direct once dataset identified",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Canadian Forest Service / Natural Resources Canada / CWFIS / Northern Forestry Centre",
+      "Apple-attributed data or role": "Wildfire/map information",
+      "License/status in notice": "© 2026; terms not stated in credit",
+      "Reuse implication": "Check CWFIS terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "CarCharging, Inc. / Blink",
+      "Apple-attributed data or role": "EV charging stations",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Generalitat de Catalunya, Departament d’Interior",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check government portal",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Causeway Technologies Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "ChargePoint, Inc.",
+      "Apple-attributed data or role": "EV charging stations",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Chatmeter",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "CIRRANTiC",
+      "Apple-attributed data or role": "EV charging stations",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "City of Gold Coast",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec. in notice; official open-data portal linked",
+      "Reuse implication": "Check dataset-specific license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Clinia Health Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "City of Yokohama",
+      "Apple-attributed data or role": "Takeout/delivery restaurant data",
+      "License/status in notice": "**Open – CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Closca Design S.L.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Commonwealth of Australia",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**Open – CC BY 4.0** for this credited item",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "ConcreteDisciples.com",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Consistently",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "CoreLogic",
+      "Apple-attributed data or role": "**U.S. property parcel data**",
+      "License/status in notice": "©/commercial; no open license stated",
+      "Reuse implication": "Separate commercial license",
+      "Source": "A0, CORE"
+    },
+    {
+      "Provider / credited entity": "DAC Group",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Das Örtliche",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "DataCentric",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "dataPlor, Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Department of Natural Resources Canada / CanVec",
+      "Apple-attributed data or role": "CanVec map data",
+      "License/status in notice": "**All rights reserved** in notice",
+      "Reuse implication": "Separate/check official terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "CGIAR Consortium for Spatial Information",
+      "Apple-attributed data or role": "SRTM terrain/elevation dataset",
+      "License/status in notice": "License not stated in Apple notice",
+      "Reuse implication": "Check original SRTM/CGIAR terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Dianping",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Digital Advantage Corp.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Digitale Medier 1881 AS",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Digital Maas Pty Ltd.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Direção-Geral da Saúde, Portugal",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check government source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Dirección General de Tráfico, Spain",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**Open – CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "DLR e.V.",
+      "Apple-attributed data or role": "Geospatial/map source material, 2010–2014",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate/check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Airbus Defence and Space GmbH",
+      "Apple-attributed data or role": "Geospatial/map source, 2017",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "DMTI Spatial Inc.",
+      "Apple-attributed data or role": "Map and postal data",
+      "License/status in notice": "Licensed/sub-licensed",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Canada Post Corporation",
+      "Apple-attributed data or role": "Postal Code OM source underlying DMTI sublicense",
+      "License/status in notice": "**Proprietary/licensed**",
+      "Reuse implication": "Do not infer reuse",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "DNE – Ministère de l’Education Nationale, France",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.; duplicated in notice",
+      "Reuse implication": "Check linked government dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "DTG BV",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Easy.co.il Ltd.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "E-Mapping Solutions Sdn Bhd",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "European Space Agency",
+      "Apple-attributed data or role": "GlobCover source",
+      "License/status in notice": "© 2010; license unspecified here",
+      "Reuse implication": "Check GlobCover terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "UCLouvain",
+      "Apple-attributed data or role": "GlobCover source",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check dataset terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Esri Community Maps contributors",
+      "Apple-attributed data or role": "Road-closure/community map data",
+      "License/status in notice": "**Open – CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "European Environment Agency",
+      "Apple-attributed data or role": "Environmental map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check EEA reuse policy",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Estonian Environmental Register",
+      "Apple-attributed data or role": "Environmental map data, dated 2021-01-01",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Burgenland",
+      "Apple-attributed data or role": "Environmental/map contribution",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Kärnten",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Niederösterreich",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Oberösterreich",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Salzburg",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Steiermark",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Tirol",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Land Vorarlberg",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Stadt Wien",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Austrian Environment Agency",
+      "Apple-attributed data or role": "Aggregates the preceding environmental data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source/aggregation terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "European Union EFFIS",
+      "Apple-attributed data or role": "Fire/environmental map data",
+      "License/status in notice": "**Open – CC BY 4.0**, modified by Apple",
+      "Reuse implication": "Source-direct; attribute + note modifications",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Evermaps",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Experian Australia Pty Ltd",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Factual",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Flickr",
+      "Apple-attributed data or role": "Shapefiles Public Dataset v1.0",
+      "License/status in notice": "Dataset-specific terms not stated",
+      "Reuse implication": "Check Flickr dataset terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Fogos.pt",
+      "Apple-attributed data or role": "Fire-source data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "UK Food Standards Agency",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "Crown copyright",
+      "Reuse implication": "Check public-sector reuse terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Foursquare",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Kompass Freytag & Berndt",
+      "Apple-attributed data or role": "**Hiking data**",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Galleria Borghese",
+      "Apple-attributed data or role": "Borghese Gallery/Museum content",
+      "License/status in notice": "“By concession/courtesy”; no general license",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GasBuddy / OpenStore LLC",
+      "Apple-attributed data or role": "Data type **not specified**",
+      "License/status in notice": "**All rights reserved**",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GEBCO Compilation Group",
+      "Apple-attributed data or role": "GEBCO 2019 Grid / bathymetric map data",
+      "License/status in notice": "License not stated in credit",
+      "Reuse implication": "Obtain from GEBCO and follow its terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "G.E. GEOMETRIKI Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GeoJunxion",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GeoNames and contributors",
+      "Apple-attributed data or role": "Geographic-name/location data",
+      "License/status in notice": "License omitted from Apple credit",
+      "Reuse implication": "Obtain from GeoNames under source terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Geoscape Australia",
+      "Apple-attributed data or role": "Geospatial/map products",
+      "License/status in notice": "Copyright/disclaimer expressly referenced",
+      "Reuse implication": "Check Geoscape terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Geospatial Information Authority of Japan",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check Japanese government terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GeoTechnologies, Inc.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GeoX",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ofek",
+      "Apple-attributed data or role": "Map data jointly with GeoX/Systematics",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Systematics",
+      "Apple-attributed data or role": "Same",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Globetech Co., Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Golden Pages (Ireland)",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Good Shepherd Engineering",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Government of Ireland",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "Apple says **“CC BY 40”**; apparently intended 4.0",
+      "Reuse implication": "Check exact linked dataset/license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "South Australia Country Fire Service",
+      "Apple-attributed data or role": "Warnings/incidents, sourced from Dec. 3, 2021 onward",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Western Australia Dept. of Fire & Emergency Services",
+      "Apple-attributed data or role": "Fire/emergency map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "GreatSchools, Inc.",
+      "Apple-attributed data or role": "“Data”; likely school-related but Apple does not specify",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Gurunavi, Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Herold.at",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Haas Alert",
+      "Apple-attributed data or role": "**Roadway alerts**",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Hexagon",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Hundred Times Maps Pte. Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "iFoodie",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "INEGI / DENUE",
+      "Apple-attributed data or role": "DENUE 2025 + map data; modified by Apple; no endorsement",
+      "License/status in notice": "©/government terms not stated here",
+      "Reuse implication": "Obtain direct from INEGI",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "IGN – Institut national de l’information géographique et forestière",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "© 2026; terms not specified in notice",
+      "Reuse implication": "Check IGN dataset terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Instituto Nacional de Pesquisas Espaci… / INPE",
+      "Apple-attributed data or role": "Map/fire-related source linked by Apple",
+      "License/status in notice": "Name truncated; ©/unspec.",
+      "Reuse implication": "Verify exact entity/dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Intermap",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "© 2012",
+      "Reuse implication": "Separate permission unless dataset terms provide otherwise",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Italiaonline",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Just Dial Ltd.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Läkemedelsverket",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Lastmile Retail",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "LinkMercado / TeleListas.net",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "LINZ / Land Information New Zealand",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**CC BY 3.0 NZ** in Apple’s specific credit",
+      "Reuse implication": "Source-direct under credited version",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Localeze",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Localistico",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Local Knowledge",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Location3",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ayuntamiento de Madrid",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check municipal portal",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Mapa GISrael",
+      "Apple-attributed data or role": "Israel map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "MapCity / Equifax",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "MapData Services Pty Ltd.",
+      "Apple-attributed data or role": "New Zealand mapping",
+      "License/status in notice": "©/license referenced",
+      "Reuse implication": "Check contractual terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "PSMA",
+      "Apple-attributed data or role": "Underlying NZ/Australasian mapping source",
+      "License/status in notice": "License referenced",
+      "Reuse implication": "Check source license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "MapIT MSC Sdn Bhd",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "MapKing",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Maplebear Inc. / Instacart",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "MapMyIndia / CE Info Systems Pvt. Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate commercial license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Maponics LLC",
+      "Apple-attributed data or role": "**Neighborhood data**",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Maxar Technologies, Inc.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/commercial; no open license identified",
+      "Reuse implication": "Separate commercial license",
+      "Source": "A0, MAX"
+    },
+    {
+      "Provider / credited entity": "MDA Information Systems, Inc.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Menufy.com LLC",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Metria",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Milano Cortina 2026",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check event/organizer terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Milestone Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ministère des Solidarités et de la Santé, France",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "Government dataset; exact license unstated",
+      "Reuse implication": "Check linked data.gouv.fr dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ministério da Saúde, Portugal",
+      "Apple-attributed data or role": "**Unspecified “Data”**",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Verify role/dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Mobilosoft SPRL",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "MomentFeed",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Nancy Milholland",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NASA",
+      "Apple-attributed data or role": "Unspecified geospatial source",
+      "License/status in notice": "U.S. federal government source",
+      "Reuse implication": "Source-direct where federal work; verify dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NASA Earth Observatory",
+      "Apple-attributed data or role": "Unspecified earth-observation source",
+      "License/status in notice": "Dataset/content-specific",
+      "Reuse implication": "Check original item",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NOAA National Geophysical Data Center",
+      "Apple-attributed data or role": "Unspecified geophysical source",
+      "License/status in notice": "U.S. federal source",
+      "Reuse implication": "Source-direct where original federal work",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "National Geospatial-Intelligence Agency",
+      "Apple-attributed data or role": "VMAP0/material",
+      "License/status in notice": "U.S. government; special acknowledgement",
+      "Reuse implication": "Source-direct only from authoritative source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "U.S. National Imagery and Mapping Agency, historical",
+      "Apple-attributed data or role": "Source materials for VMAP0",
+      "License/status in notice": "Reproduced with permission; no endorsement",
+      "Reuse implication": "Check source provenance",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "U.S. Department of Defense",
+      "Apple-attributed data or role": "Mentioned as **non-endorsing**, not clearly a data supplier",
+      "License/status in notice": "N/A",
+      "Reuse implication": "Not a standalone reuse grant",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "National Land Survey of Finland",
+      "Apple-attributed data or role": "Topographic Database 2014",
+      "License/status in notice": "License externally referenced",
+      "Reuse implication": "Obtain source + follow NLS license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NRG EV Services LLC / EVgo",
+      "Apple-attributed data or role": "EV charging stations",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NTT Data Corporation",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NYC Open Data",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "Open-data portal, precise dataset/license not stated",
+      "Reuse implication": "Source-direct after identifying dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "The Oddle Company Pte. Ltd.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Oi S.A.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "One Network USA Inc.",
+      "Apple-attributed data or role": "**U.S. traffic data**",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "UK public-sector information, unspecified",
+      "Apple-attributed data or role": "Unspecified component",
+      "License/status in notice": "**Open Government Licence v3.0**",
+      "Reuse implication": "Source-direct when dataset identified",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Ordnance Survey",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "Crown copyright/database right 2017",
+      "Reuse implication": "Use only under applicable OS license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Royal Mail",
+      "Apple-attributed data or role": "Postal data",
+      "License/status in notice": "Copyright/database right 2017",
+      "Reuse implication": "Separate/license-specific reuse",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Commonwealth of Australia / OSDM",
+      "Apple-attributed data or role": "OSDM map data, 2012",
+      "License/status in notice": "Used **with permission**; disclaimer",
+      "Reuse implication": "Check source terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "PagesJaunes S.A.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Parkopedia Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Partoo",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "PinMeTo",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Pitchup.com",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Placeable",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "PositionTech",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Poste Italiane S.p.A.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Geolancer / Quadrant",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Quandoo GmbH",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "National Weather Service / NOAA",
+      "Apple-attributed data or role": "**Weather models, weather-station data, radar, severe-weather alerts**",
+      "License/status in notice": "U.S. federal source",
+      "Reuse implication": "Obtain direct from NOAA/NWS",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Environment and Climate Change Canada",
+      "Apple-attributed data or role": "**Weather models, severe-weather alerts**",
+      "License/status in notice": "Government source; exact feed terms not stated here",
+      "Reuse implication": "Obtain direct under applicable Canada terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Deutscher Wetterdienst",
+      "Apple-attributed data or role": "**Weather models**",
+      "License/status in notice": "Terms not specified here",
+      "Reuse implication": "Check DWD open-data/feed terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "UK Met Office",
+      "Apple-attributed data or role": "**Weather models and radar**",
+      "License/status in notice": "Terms not specified here",
+      "Reuse implication": "Check source/product license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "ECMWF",
+      "Apple-attributed data or role": "**Weather models**, paired with Met Office in attribution",
+      "License/status in notice": "Terms not specified here",
+      "Reuse implication": "Check ECMWF dataset terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Japan Meteorological Agency",
+      "Apple-attributed data or role": "**Weather models, station data, severe-weather alerts**",
+      "License/status in notice": "Government source; exact terms unstated",
+      "Reuse implication": "Check JMA terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "EUMETNET / Meteoalarm",
+      "Apple-attributed data or role": "**Severe-weather alerts**",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Check Meteoalarm terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Australian Bureau of Meteorology",
+      "Apple-attributed data or role": "**Severe-weather alerts**",
+      "License/status in notice": "Government terms",
+      "Reuse implication": "Check BOM terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "QWeather",
+      "Apple-attributed data or role": "**Severe-weather alerts and air quality**",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Separate/check API license",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Instituto Nacional de Meteorologia, Brazil",
+      "Apple-attributed data or role": "**Severe-weather alerts**",
+      "License/status in notice": "Government source",
+      "Reuse implication": "Check INMET terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Thai Meteorological Department",
+      "Apple-attributed data or role": "**Severe-weather alerts**",
+      "License/status in notice": "Government source",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "India Meteorological Department",
+      "Apple-attributed data or role": "**Severe-weather alerts**",
+      "License/status in notice": "Government source",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Servicio Meteorológico Nacional / CONAGUA",
+      "Apple-attributed data or role": "**Severe-weather alerts**",
+      "License/status in notice": "Government source",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "rcdb.com",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check upstream",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Recargo, Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Regio Ltd.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "RenderSEO",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Renzo Piano Building Workshop – Architects",
+      "Apple-attributed data or role": "Auditorium Parco della Musica attribution/content",
+      "License/status in notice": "No reusable-data license stated",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Reputation.com",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Rio SEO",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Rocketdata",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Sadler Consultants Europe GmbH",
+      "Apple-attributed data or role": "Urban-access-regulation-related credited material; notice gives no data-type label",
+      "License/status in notice": "“Copyright and license”",
+      "Reuse implication": "Check source-specific terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "SemaConnect",
+      "Apple-attributed data or role": "EV charging stations",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Sensis",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "© 2020; unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Shobunsha Publications, Inc.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Sim Partners",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Slice Solutions Inc. / Slice",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "SolvHealth",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "SpotHero, Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "SPPIF-CONAFOR",
+      "Apple-attributed data or role": "Map/forest data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "CONABIO",
+      "Apple-attributed data or role": "Joint forest/map source",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check Mexican government terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "NSW Rural Fire Service",
+      "Apple-attributed data or role": "Fire/emergency map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Queensland Fire and Emergency Services",
+      "Apple-attributed data or role": "Fire/emergency map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution; verify Apple hyperlink",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Statistics Canada",
+      "Apple-attributed data or role": "Dataset/type not specified",
+      "License/status in notice": "Terms not stated in notice",
+      "Reuse implication": "Identify exact dataset first",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "StudioSit SA",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "SweetIQ",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Swisscom Directories AG",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "swisstopo",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©; no license identified here",
+      "Reuse implication": "Check specific swisstopo product terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Tabelog",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Terra Mapping The Globe S.A.",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Texas Parks and Wildlife Department – State Parks Division",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "State-government source; terms not stated",
+      "Reuse implication": "Check source terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Top Local Manager",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Tripadvisor",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "TripService B.V.",
+      "Apple-attributed data or role": "**Traffic data**",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Trust for Public Land",
+      "Apple-attributed data or role": "Map-data source",
+      "License/status in notice": "Terms not stated",
+      "Reuse implication": "Check TPL data terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Uberall",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "UNAVCO",
+      "Apple-attributed data or role": "Map/geodetic data",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check EarthScope/UNAVCO terms",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "EarthScope Consortium",
+      "Apple-attributed data or role": "Joint geodetic/map source",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Check source",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "U.S. Census Bureau",
+      "Apple-attributed data or role": "**TIGER/Line files**",
+      "License/status in notice": "Original U.S.-government works not claimed as protected by Apple",
+      "Reuse implication": "Source-direct from Census",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "U.S. Department of State",
+      "Apple-attributed data or role": "Map/geopolitical source",
+      "License/status in notice": "U.S.-government source",
+      "Reuse implication": "Obtain direct; verify dataset",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "U.S. Geological Survey",
+      "Apple-attributed data or role": "Map/geospatial source",
+      "License/status in notice": "U.S.-government source",
+      "Reuse implication": "Obtain direct",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Vejdirektoratet",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Victoria Dept. Environment, Land, Water & Planning",
+      "Apple-attributed data or role": "Map data",
+      "License/status in notice": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Where 2 Get It / Brandify",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Yell",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Yellow Pages Group Corp.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Yellow Pages Turkey",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Yelp",
+      "Apple-attributed data or role": "**Reviews**",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "No independent reuse from Apple",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Yext, Inc.",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    },
+    {
+      "Provider / credited entity": "Zomato",
+      "Apple-attributed data or role": "Business listings",
+      "License/status in notice": "©/unspec.",
+      "Reuse implication": "Separate permission",
+      "Source": "A0"
+    }
+  ],
+  "transit_providers": [
+    {
+      "Provider / source": "MTC / 511.org",
+      "Geographic or functional role in notice": "San Francisco Bay Area transit",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check MTC feed license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "511 NY",
+      "Geographic or functional role in notice": "AirTrain JFK; Westchester County transit",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check 511 NY terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "AAATA / TheRide",
+      "Geographic or functional role in notice": "Scheduling, geographic and real-time transit data",
+      "License/status stated by Apple": "**By permission**",
+      "Reuse implication": "Separate permission",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "AC Transit",
+      "Geographic or functional role in notice": "Alameda County, California",
+      "License/status stated by Apple": "**CC BY 3.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "ACT Government",
+      "Geographic or functional role in notice": "Canberra",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check government terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "ACTV",
+      "Geographic or functional role in notice": "Venice",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Adelaide Metro",
+      "Geographic or functional role in notice": "Adelaide",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "AMB Barcelona",
+      "Geographic or functional role in notice": "Barcelona",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check upstream",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Alliance Atlantique",
+      "Geographic or functional role in notice": "Parthenay, France",
+      "License/status stated by Apple": "Official data.gouv.fr source linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Amelys",
+      "Geographic or functional role in notice": "Montargis, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Ametis",
+      "Geographic or functional role in notice": "Amiens, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Municipality of Anchorage",
+      "Geographic or functional role in notice": "Anchorage",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check municipal data terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Arvin Transit",
+      "Geographic or functional role in notice": "Arvin, California",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Astuce",
+      "Geographic or functional role in notice": "Rouen, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Auckland Transport",
+      "Geographic or functional role in notice": "Auckland",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check AT open-data terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Azienda Napoletana Mobilità",
+      "Geographic or functional role in notice": "Naples",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check municipal/operator terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "baybus",
+      "Geographic or functional role in notice": "New Zealand",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check upstream",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "BC Transit",
+      "Geographic or functional role in notice": "British Columbia",
+      "License/status stated by Apple": "Terms unstated in line",
+      "Reuse implication": "Check BC Transit/Open Government terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Bibus",
+      "Geographic or functional role in notice": "Brest, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Bloomington Transit",
+      "Geographic or functional role in notice": "Indiana",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Châteauroux Métropole",
+      "Geographic or functional role in notice": "Châteauroux, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Chicago Transit Authority",
+      "Geographic or functional role in notice": "Chicago",
+      "License/status stated by Apple": "Terms unstated in Apple notice",
+      "Reuse implication": "Check CTA Developer Center terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Annapolis",
+      "Geographic or functional role in notice": "Annapolis, Maryland",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Brampton",
+      "Geographic or functional role in notice": "Brampton, Ontario",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Brandon",
+      "Geographic or functional role in notice": "Brandon, Manitoba",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Burlington",
+      "Geographic or functional role in notice": "Burlington, Ontario",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Calgary / Calgary Transit",
+      "Geographic or functional role in notice": "Calgary",
+      "License/status stated by Apple": "**Open Government License**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Edmonton",
+      "Geographic or functional role in notice": "Edmonton",
+      "License/status stated by Apple": "Official open-data source linked",
+      "Reuse implication": "Check city open-data license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Grand Prairie / Grande Prairie",
+      "Geographic or functional role in notice": "Alberta",
+      "License/status stated by Apple": "“under licence”",
+      "Reuse implication": "Check exact city/license; spelling should be verified",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Guelph",
+      "Geographic or functional role in notice": "Guelph",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city open data",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Hamilton Street Railway / City of Hamilton",
+      "Geographic or functional role in notice": "Hamilton",
+      "License/status stated by Apple": "**City open-data license**",
+      "Reuse implication": "Source-direct under city terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Las Palmas de Gran Canaria",
+      "Geographic or functional role in notice": "Spain",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city source",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Mississauga / MiWay",
+      "Geographic or functional role in notice": "Mississauga",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city open-data terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Moncton",
+      "Geographic or functional role in notice": "Moncton",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Phoenix",
+      "Geographic or functional role in notice": "Phoenix",
+      "License/status stated by Apple": "Official open-data source linked",
+      "Reuse implication": "Check source license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Regina",
+      "Geographic or functional role in notice": "Regina",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of St. Albert",
+      "Geographic or functional role in notice": "St. Albert",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Saint John",
+      "Geographic or functional role in notice": "Saint John",
+      "License/status stated by Apple": "**Open Government License**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "San Francisco Municipal Transportation Agency / City & County of San Francisco",
+      "Geographic or functional role in notice": "San Francisco",
+      "License/status stated by Apple": "**Nonexclusive, limited, revocable license**",
+      "Reuse implication": "Do not assume open redistribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Santa Monica",
+      "Geographic or functional role in notice": "Santa Monica",
+      "License/status stated by Apple": "**ODC Attribution License**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "City of Vienna",
+      "Geographic or functional role in notice": "Vienna",
+      "License/status stated by Apple": "Austrian open-data portal linked",
+      "Reuse implication": "Check exact source license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Clermont Auvergne Métropole",
+      "Geographic or functional role in notice": "Clermont, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Collectivité de Corse",
+      "Geographic or functional role in notice": "Corsica",
+      "License/status stated by Apple": "Official regional data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Communauté d’Agglomération de Nevers",
+      "Geographic or functional role in notice": "Nevers",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Communauté d’Agglomération du Pays Ajaccien",
+      "Geographic or functional role in notice": "Pays Ajaccien",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Communauté d’Agglomération Royan Atlantique",
+      "Geographic or functional role in notice": "Royan Atlantique",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Communauté de Communes de l’Ouest Vosgien",
+      "Geographic or functional role in notice": "Ouest Vosgien",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Communauté Urbaine d’Arras",
+      "Geographic or functional role in notice": "Arras",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Connect-Fahrplanauskunft GmbH",
+      "Geographic or functional role in notice": "Lower Saxony and Bremen",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Consell Insular d’Eivissa",
+      "Geographic or functional role in notice": "Ibiza",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Consell Insular de Menorca",
+      "Geographic or functional role in notice": "Menorca",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Consorci Transports Mallorca",
+      "Geographic or functional role in notice": "Mallorca",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "CRTA",
+      "Geographic or functional role in notice": "Corpus Christi, Texas",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "CRTM",
+      "Geographic or functional role in notice": "Madrid",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check regional open-data terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "CTM SpA",
+      "Geographic or functional role in notice": "Italy/Cagliari",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "CTS",
+      "Geographic or functional role in notice": "Strasbourg",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "C-TRAN",
+      "Geographic or functional role in notice": "Vancouver, Washington",
+      "License/status stated by Apple": "**By permission**",
+      "Reuse implication": "Separate permission",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "CUTR-at-USF",
+      "Geographic or functional role in notice": "Transit data",
+      "License/status stated by Apple": "**Apache License 2.0** stated by Apple",
+      "Reuse implication": "Source-direct subject to exact dataset scope",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "De Lijn",
+      "Geographic or functional role in notice": "Belgian public-transport data",
+      "License/status stated by Apple": "“reused under license”",
+      "Reuse implication": "Check exact license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Digitransit",
+      "Geographic or functional role in notice": "Finland",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check Digitransit license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "DiviaMobilités",
+      "Geographic or functional role in notice": "Dijon",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "EasyWay",
+      "Geographic or functional role in notice": "Transit data; location not specified in credit",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Verify geographic scope and license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "EMT Madrid",
+      "Geographic or functional role in notice": "Madrid",
+      "License/status stated by Apple": "Official open-data source linked",
+      "Reuse implication": "Check EMT terms",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Entur",
+      "Geographic or functional role in notice": "Norway",
+      "License/status stated by Apple": "Official Norwegian data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Envia",
+      "Geographic or functional role in notice": "France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset/license",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Environment Canterbury",
+      "Geographic or functional role in notice": "Canterbury",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A1"
+    },
+    {
+      "Provider / source": "Estonian Road Administration",
+      "Geographic or functional role in notice": "Estonia",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check government terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Estérel Côte d’Azur Agglomération",
+      "Geographic or functional role in notice": "Côte d’Azur",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Eurométropole de Metz",
+      "Geographic or functional role in notice": "Metz",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Eurostar International Ltd.",
+      "Geographic or functional role in notice": "Eurostar",
+      "License/status stated by Apple": "data.gouv.fr source linked",
+      "Reuse implication": "Check exact license/rights",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Fairfax Connector",
+      "Geographic or functional role in notice": "Fairfax, Virginia",
+      "License/status stated by Apple": "Provided “in part”",
+      "Reuse implication": "Check source terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Ferrocarrils de la Generalitat de Catalunya",
+      "Geographic or functional role in notice": "Barcelona",
+      "License/status stated by Apple": "**Checked daily**; license not stated",
+      "Reuse implication": "Check FGC terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Fetranspor",
+      "Geographic or functional role in notice": "Rio de Janeiro",
+      "License/status stated by Apple": "“in part … under license”",
+      "Reuse implication": "Separate/check contractual terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Fil Bleu",
+      "Geographic or functional role in notice": "Tours",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Filibus",
+      "Geographic or functional role in notice": "Chartres",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "FGV",
+      "Geographic or functional role in notice": "Valencia",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Fluo Grand Est",
+      "Geographic or functional role in notice": "Grand Est",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Fort Worth Transportation Authority / The T",
+      "Geographic or functional role in notice": "Fort Worth",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check successor/provider GTFS terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Gobierno de Navarra",
+      "Geographic or functional role in notice": "Navarra",
+      "License/status stated by Apple": "Official open-government source",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Gobierno Vasco",
+      "Geographic or functional role in notice": "Basque Country",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Government of Catalonia",
+      "Geographic or functional role in notice": "Catalonia",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Gradski Parking",
+      "Geographic or functional role in notice": "Šibenik",
+      "License/status stated by Apple": "**Croatian Open License** for public-authority information",
+      "Reuse implication": "Source-direct under referenced license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Grand Avignon",
+      "Geographic or functional role in notice": "Grand Avignon",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Grand Besançon Métropole",
+      "Geographic or functional role in notice": "Besançon",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Greater Cleveland Regional Transit Authority",
+      "Geographic or functional role in notice": "Ohio/Cleveland",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Greater Sudbury Transit",
+      "Geographic or functional role in notice": "Sudbury",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Greater Wellington Region Council / Metlink",
+      "Geographic or functional role in notice": "New Zealand",
+      "License/status stated by Apple": "Official open-data source linked",
+      "Reuse implication": "Check source license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "GTT",
+      "Geographic or functional role in notice": "Turin",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Halifax",
+      "Geographic or functional role in notice": "Halifax, Nova Scotia",
+      "License/status stated by Apple": "**Open Government License**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Hillsborough Area Regional Transit Authority",
+      "Geographic or functional role in notice": "Tampa",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "HSL",
+      "Geographic or functional role in notice": "Helsinki",
+      "License/status stated by Apple": "Terms unstated in Apple notice",
+      "Reuse implication": "Check HSL open-data license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "HVV",
+      "Geographic or functional role in notice": "Hamburg",
+      "License/status stated by Apple": "Government transparency portal linked",
+      "Reuse implication": "Check source license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Ilévia",
+      "Geographic or functional role in notice": "Lille",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check source license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "ITO World Ltd.",
+      "Geographic or functional role in notice": "Great Britain and Ireland transit aggregation",
+      "License/status stated by Apple": "**All rights reserved** on ITO layer; open upstream components",
+      "Reuse implication": "Mixed; do not infer right to ITO compilation",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Arriva UK Bus",
+      "Geographic or functional role in notice": "Partner/source for ITO World",
+      "License/status stated by Apple": "Terms not separately stated",
+      "Reuse implication": "Check upstream",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Go-Ahead Group",
+      "Geographic or functional role in notice": "Information source for ITO World",
+      "License/status stated by Apple": "Terms not separately stated",
+      "Reuse implication": "Check upstream",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "UK public-sector sources inside ITO GB feed",
+      "Geographic or functional role in notice": "Great Britain transit",
+      "License/status stated by Apple": "**OGL v2.0** upstream",
+      "Reuse implication": "Source-direct only from upstream source",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Irish National Transport Authority",
+      "Geographic or functional role in notice": "Upstream Irish public-sector transit data",
+      "License/status stated by Apple": "**CC BY 4.0 International**",
+      "Reuse implication": "Source-direct from NTA",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "IZILO",
+      "Geographic or functional role in notice": "Lorient",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Jakdojade",
+      "Geographic or functional role in notice": "Transit data",
+      "License/status stated by Apple": "©/terms unstated",
+      "Reuse implication": "Separate/check provider license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Jorudan",
+      "Geographic or functional role in notice": "Japan",
+      "License/status stated by Apple": "© transit data",
+      "Reuse implication": "No open license stated",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "JTB",
+      "Geographic or functional role in notice": "Japanese railroad timetable source",
+      "License/status stated by Apple": "**Unauthorized use prohibited under applicable license**",
+      "Reuse implication": "Separate permission",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Keolis Menton Riviera",
+      "Geographic or functional role in notice": "Riviera Française",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "King County",
+      "Geographic or functional role in notice": "Greater Seattle",
+      "License/status stated by Apple": "**By permission**",
+      "Reuse implication": "Check King County terms; do not infer blanket reuse",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Kingston Transit",
+      "Geographic or functional role in notice": "Kingston, Ontario",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "LADOT / Los Angeles Dept. of Transportation",
+      "Geographic or functional role in notice": "Los Angeles",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city open-data/GTFS terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Liikennevirasto",
+      "Geographic or functional role in notice": "Finland",
+      "License/status stated by Apple": "Official developer source linked",
+      "Reuse implication": "Check license/current successor",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Lignes d’Azur",
+      "Geographic or functional role in notice": "Nice",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Lisbon Open Data Portal",
+      "Geographic or functional role in notice": "Lisbon",
+      "License/status stated by Apple": "Open-data source",
+      "Reuse implication": "Check dataset-specific license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Lothian",
+      "Geographic or functional role in notice": "Edinburgh-area transit",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Edinburgh Trams",
+      "Geographic or functional role in notice": "Edinburgh transit",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Lyneo",
+      "Geographic or functional role in notice": "France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Massachusetts Department of Transportation",
+      "Geographic or functional role in notice": "Boston area",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check MassDOT open-data terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "MCTS",
+      "Geographic or functional role in notice": "Milwaukee",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "MDV GmbH",
+      "Geographic or functional role in notice": "Germany timetable",
+      "License/status stated by Apple": "**No guarantee**; license unspecified",
+      "Reuse implication": "Check provider terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "NASA GmbH",
+      "Geographic or functional role in notice": "Germany timetable jointly with MDV; **not the U.S. space agency**",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Verify entity/terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "METRA",
+      "Geographic or functional role in notice": "Chicago commuter rail",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check Metra terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Metro / Environment Canterbury transport service",
+      "Geographic or functional role in notice": "Christchurch and Timaru",
+      "License/status stated by Apple": "Terms unstated in these lines",
+      "Reuse implication": "Check NZ source terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Washington Metropolitan Area Transit Authority",
+      "Geographic or functional role in notice": "Washington, D.C. area",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check WMATA developer terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Metrolinx",
+      "Geographic or functional role in notice": "Ontario",
+      "License/status stated by Apple": "**By permission**, express accuracy/currency disclaimer",
+      "Reuse implication": "Separate/check terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "METRO Houston",
+      "Geographic or functional role in notice": "Houston route and arrival data",
+      "License/status stated by Apple": "**By permission**",
+      "Reuse implication": "Separate/check developer license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Metropolitan Transportation Authority",
+      "Geographic or functional role in notice": "New York",
+      "License/status stated by Apple": "Logo/trademark **used with permission**; transit-data role not separately described in that line",
+      "Reuse implication": "Check MTA data terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "La Métropole Mobilité",
+      "Geographic or functional role in notice": "Aix-Marseille-Provence/Bouches-du-Rhône",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Michiana Area Council of Governments",
+      "Geographic or functional role in notice": "Indiana",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check regional feed terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Town of Milton",
+      "Geographic or functional role in notice": "Milton, Ontario",
+      "License/status stated by Apple": "**Open Government Licence**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Ministry of Transportation of Israel",
+      "Geographic or functional role in notice": "Israel",
+      "License/status stated by Apple": "Data provided; terms unstated",
+      "Reuse implication": "Check government license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Moovit",
+      "Geographic or functional role in notice": "Transit data",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Separate commercial license likely required",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Movilidad Granada",
+      "Geographic or functional role in notice": "Granada",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Municipality of Lecce",
+      "Geographic or functional role in notice": "Lecce",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Municipality of Palermo",
+      "Geographic or functional role in notice": "Palermo",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Municipality of Santander",
+      "Geographic or functional role in notice": "Santander",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "MVV",
+      "Geographic or functional role in notice": "Germany/Munich region",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check open-data terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "Network Rail Infrastructure Ltd.",
+      "Geographic or functional role in notice": "Great Britain rail information",
+      "License/status stated by Apple": "Copyright/proprietary attribution",
+      "Reuse implication": "Check rail-data terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "National Rail Enquiries",
+      "Geographic or functional role in notice": "Powers/display source for Network Rail information",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Separate/check terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "NJ Transit",
+      "Geographic or functional role in notice": "New Jersey",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check developer/GTFS terms",
+      "Source": "A2"
+    },
+    {
+      "Provider / source": "New York City DOT",
+      "Geographic or functional role in notice": "Staten Island Ferry",
+      "License/status stated by Apple": "Government data with modification/signage disclaimer",
+      "Reuse implication": "Check NYC open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Niagara Region",
+      "Geographic or functional role in notice": "Ontario",
+      "License/status stated by Apple": "**Open Government Licence**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "NVBW",
+      "Geographic or functional role in notice": "Baden-Württemberg",
+      "License/status stated by Apple": "Transit data",
+      "Reuse implication": "Check NVBW terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "OpenStreetMap contributors",
+      "Geographic or functional role in notice": "Certain map data within NVBW-related material",
+      "License/status stated by Apple": "**ODbL**",
+      "Reuse implication": "Source-direct under ODbL",
+      "Source": "A3, OSM"
+    },
+    {
+      "Provider / source": "NWL",
+      "Geographic or functional role in notice": "Germany",
+      "License/status stated by Apple": "Official transit open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Oahu Transit Services / TheBus",
+      "Geographic or functional role in notice": "Oahu",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check feed terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Oise Mobilité",
+      "Geographic or functional role in notice": "Oise, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "City of Ottawa",
+      "Geographic or functional role in notice": "Ottawa",
+      "License/status stated by Apple": "**Open Government License**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Ondéa CTLB",
+      "Geographic or functional role in notice": "Aix-les-Bains/Lac du Bourget",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Open Toscana",
+      "Geographic or functional role in notice": "Tuscany",
+      "License/status stated by Apple": "Official open-data portal",
+      "Reuse implication": "Check specific license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "PART",
+      "Geographic or functional role in notice": "North Carolina",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Pau Béarn Pyrénées Mobilités",
+      "Geographic or functional role in notice": "Pau",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Piemonte Region Government",
+      "Geographic or functional role in notice": "Piemonte",
+      "License/status stated by Apple": "Official open-data portal",
+      "Reuse implication": "Check dataset license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Pinpoint",
+      "Geographic or functional role in notice": "Santa Cruz, California",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Port Authority of Allegheny County",
+      "Geographic or functional role in notice": "Pittsburgh",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check current agency/open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Public Transportation Open Data Center",
+      "Geographic or functional role in notice": "Japan",
+      "License/status stated by Apple": "Transit data; accuracy/integrity disclaimer",
+      "Reuse implication": "Check PTODC terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Queensland Government",
+      "Geographic or functional role in notice": "Queensland",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Région des Pays de la Loire",
+      "Geographic or functional role in notice": "Pays de la Loire",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Regione Autònoma de Sardegna",
+      "Geographic or functional role in notice": "Sardinia",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check regional terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Regione Calabria",
+      "Geographic or functional role in notice": "Calabria",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check regional terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Rejseplanen",
+      "Geographic or functional role in notice": "Denmark",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider/open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Renfe",
+      "Geographic or functional role in notice": "Catalonia/Spain",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Rhein-Neckar-Verkehr GmbH",
+      "Geographic or functional role in notice": "Rhein-Neckar",
+      "License/status stated by Apple": "Official open-data source linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Rider Transit",
+      "Geographic or functional role in notice": "Concord/Kannapolis",
+      "License/status stated by Apple": "**CC BY 3.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "La Roche-sur-Yon Agglomération",
+      "Geographic or functional role in notice": "La Roche-sur-Yon",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Roma Mobilità",
+      "Geographic or functional role in notice": "Rome",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "PSTA",
+      "Geographic or functional role in notice": "St. Petersburg, Florida",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Grand River Transit / Regional Municipality of Waterloo",
+      "Geographic or functional role in notice": "Waterloo Region",
+      "License/status stated by Apple": "“under licence”",
+      "Reuse implication": "Check exact regional license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Réseau de transport métropolitain",
+      "Geographic or functional role in notice": "Greater Montreal",
+      "License/status stated by Apple": "**By permission**",
+      "Reuse implication": "Separate/check terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Roam Transit",
+      "Geographic or functional role in notice": "Banff",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Center for Mobility Equity",
+      "Geographic or functional role in notice": "Maryland",
+      "License/status stated by Apple": "Transit data",
+      "Reuse implication": "Terms not stated; role should be verified",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "RTC",
+      "Geographic or functional role in notice": "Québec City",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "RTA Dubai",
+      "Geographic or functional role in notice": "Dubai",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check RTA terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Saint-Etienne Métropole",
+      "Geographic or functional role in notice": "Saint-Etienne",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Santa Cruz Metropolitan Transit District",
+      "Geographic or functional role in notice": "Santa Cruz",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "San Joaquin RTD",
+      "Geographic or functional role in notice": "Stockton / San Joaquin",
+      "License/status stated by Apple": "**CC BY 3.0 Unported**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "SAMTD / Cherriots",
+      "Geographic or functional role in notice": "Salem, Oregon",
+      "License/status stated by Apple": "**SAMTD Data License Agreement**",
+      "Reuse implication": "Follow agency-specific agreement",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "SBB / Swiss open transport data",
+      "Geographic or functional role in notice": "Switzerland",
+      "License/status stated by Apple": "Official open-transport portal linked",
+      "Reuse implication": "Check dataset terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Sète Agglopole Méditerranée",
+      "Geographic or functional role in notice": "Sète",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "SETRAM",
+      "Geographic or functional role in notice": "Le Mans",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Société de Transport de Lévis",
+      "Geographic or functional role in notice": "Lévis",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check agency terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Start Romagna",
+      "Geographic or functional role in notice": "Romagna",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check agency terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "STIB",
+      "Geographic or functional role in notice": "Brussels",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "STM",
+      "Geographic or functional role in notice": "Montreal",
+      "License/status stated by Apple": "**By permission**",
+      "Reuse implication": "Separate/check terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "STO",
+      "Geographic or functional role in notice": "Gatineau",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check agency terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Strætó BS",
+      "Geographic or functional role in notice": "Iceland",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check Icelandic feed terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "STTR",
+      "Geographic or functional role in notice": "Québec, Canada",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "STS",
+      "Geographic or functional role in notice": "Sherbrooke",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Swiftly, Inc.",
+      "Geographic or functional role in notice": "Transit data",
+      "License/status stated by Apple": "Commercial-provider terms unstated",
+      "Reuse implication": "Separate permission",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Syndicat mixte Atoumod",
+      "Geographic or functional role in notice": "Lisieux",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TAC",
+      "Geographic or functional role in notice": "Châtellerault",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Tango",
+      "Geographic or functional role in notice": "Nîmes",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TAO",
+      "Geographic or functional role in notice": "Orléans",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TBM",
+      "Geographic or functional role in notice": "Bordeaux",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TEC",
+      "Geographic or functional role in notice": "Wallonia",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transport for London",
+      "Geographic or functional role in notice": "London",
+      "License/status stated by Apple": "**TfL Open Data**",
+      "Reuse implication": "Source-direct under TfL terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Ordnance Survey",
+      "Geographic or functional role in notice": "Component of TfL-related map data",
+      "License/status stated by Apple": "Crown copyright/database rights",
+      "Reuse implication": "Subject to OS rights",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Geomni UK",
+      "Geographic or functional role in notice": "Component of TfL-related map data",
+      "License/status stated by Apple": "© and database rights 2026",
+      "Reuse implication": "Separate permission",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TMB",
+      "Geographic or functional role in notice": "Barcelona",
+      "License/status stated by Apple": "**Checked daily**; license not stated",
+      "Reuse implication": "Check TMB terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Town of Oakville",
+      "Geographic or functional role in notice": "Oakville, Ontario",
+      "License/status stated by Apple": "**Open Government Licence**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TPER",
+      "Geographic or functional role in notice": "Bologna",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Trafi",
+      "Geographic or functional role in notice": "Transit data",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Separate/check provider license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Trafiklab.se",
+      "Geographic or functional role in notice": "Sweden",
+      "License/status stated by Apple": "Transit data platform",
+      "Reuse implication": "Check dataset/API terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transdev GMVA Mobility / Kicéo",
+      "Geographic or functional role in notice": "Vannes",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transit Windsor",
+      "Geographic or functional role in notice": "Windsor",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check city open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TransLink",
+      "Geographic or functional role in notice": "Queensland",
+      "License/status stated by Apple": "Terms unstated in line",
+      "Reuse implication": "Check Queensland feed terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transperth",
+      "Geographic or functional role in notice": "Perth",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check WA transport terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transport for NSW",
+      "Geographic or functional role in notice": "Greater Sydney",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check dataset terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transportation News Co., Ltd.",
+      "Geographic or functional role in notice": "Publisher of August 2026 **JR Timetable**",
+      "License/status stated by Apple": "**No reprinting/duplication/processing without permission**",
+      "Reuse implication": "Separate permission",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Transportes Interurbanos de Tenerife",
+      "Geographic or functional role in notice": "Tenerife",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Verify provider/open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Trenitalia",
+      "Geographic or functional role in notice": "Italy",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Trentino Trasporti SpA",
+      "Geographic or functional role in notice": "Trentino/Italy",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TUL",
+      "Geographic or functional role in notice": "Laon",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "TUS",
+      "Geographic or functional role in notice": "Soissons",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Utah Transit Authority",
+      "Geographic or functional role in notice": "Utah",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check UTA developer terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VAG",
+      "Geographic or functional role in notice": "Freiburg",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check operator terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Valencia City Council",
+      "Geographic or functional role in notice": "Valencia",
+      "License/status stated by Apple": "Terms unstated on first credit",
+      "Reuse implication": "Check municipal source",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Ayuntamiento de València",
+      "Geographic or functional role in notice": "Valencia",
+      "License/status stated by Apple": "**CC BY 4.0**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Vectalia Movilidad Cáceres",
+      "Geographic or functional role in notice": "Cáceres",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VBB Verkehrsverbund Berlin-Brandenburg",
+      "Geographic or functional role in notice": "Berlin",
+      "License/status stated by Apple": "**CC BY 3.0 DE**, adapted for Apple Maps; no warranty",
+      "Reuse implication": "Source-direct under VBB source terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Verkehrsverbund Großraum Nürnberg / VGN",
+      "Geographic or functional role in notice": "Nürnberg",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check open-data terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VIA Metropolitan Transit",
+      "Geographic or functional role in notice": "San Antonio",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check GTFS/developer terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Vichy Communauté",
+      "Geographic or functional role in notice": "Vichy",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "State of Victoria",
+      "Geographic or functional role in notice": "Victoria transit",
+      "License/status stated by Apple": "**CC BY 4.0 Australia**",
+      "Reuse implication": "Source-direct + attribution",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Vitalis / Grand Poitiers",
+      "Geographic or functional role in notice": "Grand Poitiers",
+      "License/status stated by Apple": "Official open-data source linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Frankfurt transit source, provider **not named**",
+      "Geographic or functional role in notice": "Frankfurt",
+      "License/status stated by Apple": "“Creative Commons 4.0” without exact CC variant/provider",
+      "Reuse implication": "**Ambiguous—verify before reuse**",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VMT GmbH",
+      "Geographic or functional role in notice": "Germany/Thuringia",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VRN",
+      "Geographic or functional role in notice": "Germany",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check provider terms",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VRR AöR",
+      "Geographic or functional role in notice": "Rhine-Ruhr",
+      "License/status stated by Apple": "German open-transit portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VRS GmbH",
+      "Geographic or functional role in notice": "Germany",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Verkehrsverbund Oberelbe / VVO",
+      "Geographic or functional role in notice": "Oberelbe",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "VVS",
+      "Geographic or functional role in notice": "Stuttgart",
+      "License/status stated by Apple": "Terms unstated",
+      "Reuse implication": "Check source; Apple hyperlink appears questionable",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "Waltti",
+      "Geographic or functional role in notice": "Finland",
+      "License/status stated by Apple": "Official open-data portal linked",
+      "Reuse implication": "Check license",
+      "Source": "A3"
+    },
+    {
+      "Provider / source": "ZOU!",
+      "Geographic or functional role in notice": "Région Sud, France",
+      "License/status stated by Apple": "data.gouv.fr-linked",
+      "Reuse implication": "Check dataset license",
+      "Source": "A3"
+    }
+  ],
+  "counts": {
+    "general_providers": 229,
+    "transit_providers": 229,
+    "total": 458
+  }
+}

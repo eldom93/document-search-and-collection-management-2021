@@ -3,6 +3,8 @@
 Third-party data attributions for map-related content (sourced from Apple Maps legal notices).
 
 > This file preserves required copyright, database-right, and license attributions for map, transit, weather, business listing, and related data providers.
+>
+> For provider-level rights/reuse analysis, see [`maps-data-attribution-licensing-analysis.md`](./maps-data-attribution-licensing-analysis.md).
 
 ## Contents
 
