@@ -1,6 +1,6 @@
 # Apple Maps Data Attribution and Licensing: Provider Inventory, Rights Analysis, and Reuse Implications
 
-> Companion inventory: [`maps-data-attributions.md`](./maps-data-attributions.md) · [`maps-data-attributions.json`](./maps-data-attributions.json) · [`maps-data-attributions-raw.txt`](./maps-data-attributions-raw.txt)
+> Start here: [`maps-data-attribution-quick-reference.md`](./maps-data-attribution-quick-reference.md) · Companion inventory: [`maps-data-attributions.md`](./maps-data-attributions.md) · [`maps-data-attributions.json`](./maps-data-attributions.json) · [`maps-data-attributions-raw.txt`](./maps-data-attributions-raw.txt)
 
 ## Executive summary
 

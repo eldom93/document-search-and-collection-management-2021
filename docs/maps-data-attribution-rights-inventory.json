@@ -3216,5 +3216,398 @@
     "general_providers": 229,
     "transit_providers": 229,
     "total": 458
-  }
+  },
+  "summary": {
+    "acknowledgement_revision": "2026-08-13",
+    "counts": {
+      "general_providers": 229,
+      "transit_providers": 229,
+      "total": 458
+    },
+    "general": {
+      "license_class": {
+        "open": 20,
+        "proprietary_or_permission": 8,
+        "unspecified": 194,
+        "us_federal_source": 7
+      },
+      "reuse_class": {
+        "source_direct": 24,
+        "separate_permission": 130,
+        "check_upstream": 75
+      },
+      "open_source_direct_count": 19,
+      "proprietary_or_permission_highlights_count": 8
+    },
+    "transit": {
+      "license_class": {
+        "unspecified": 186,
+        "proprietary_or_permission": 14,
+        "open": 29
+      },
+      "reuse_class": {
+        "check_upstream": 179,
+        "separate_permission": 19,
+        "source_direct": 31
+      },
+      "open_source_direct_count": 29,
+      "proprietary_or_permission_highlights_count": 14
+    },
+    "combined": {
+      "license_class": {
+        "open": 49,
+        "proprietary_or_permission": 22,
+        "unspecified": 380,
+        "us_federal_source": 7
+      },
+      "reuse_class": {
+        "source_direct": 55,
+        "separate_permission": 149,
+        "check_upstream": 254
+      },
+      "open_source_direct_count": 48
+    }
+  },
+  "open_source_direct_general": [
+    {
+      "provider": "OpenStreetMap contributors",
+      "role": "Map data",
+      "license_status": "**Open – ODbL**",
+      "reuse": "Source-direct; attribution + ODbL/share-alike"
+    },
+    {
+      "provider": "Australian Government Dept. of Agriculture, Water and the Environment",
+      "role": "Map data",
+      "license_status": "**Open – CC BY 3.0 AU**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "British Columbia public-sector information, dataset/provider unspecified",
+      "role": "Unspecified information",
+      "license_status": "**Open Government Licence – BC**",
+      "reuse": "Source-direct once dataset identified"
+    },
+    {
+      "provider": "Government of Canada public-sector information, dataset unspecified",
+      "role": "Unspecified information",
+      "license_status": "**Open Government Licence – Canada**",
+      "reuse": "Source-direct once dataset identified"
+    },
+    {
+      "provider": "City of Yokohama",
+      "role": "Takeout/delivery restaurant data",
+      "license_status": "**Open – CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Commonwealth of Australia",
+      "role": "Map data",
+      "license_status": "**Open – CC BY 4.0** for this credited item",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Dirección General de Tráfico, Spain",
+      "role": "Map data",
+      "license_status": "**Open – CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Esri Community Maps contributors",
+      "role": "Road-closure/community map data",
+      "license_status": "**Open – CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "European Union EFFIS",
+      "role": "Fire/environmental map data",
+      "license_status": "**Open – CC BY 4.0**, modified by Apple",
+      "reuse": "Source-direct; attribute + note modifications"
+    },
+    {
+      "provider": "South Australia Country Fire Service",
+      "role": "Warnings/incidents, sourced from Dec. 3, 2021 onward",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Western Australia Dept. of Fire & Emergency Services",
+      "role": "Fire/emergency map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Läkemedelsverket",
+      "role": "Map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "LINZ / Land Information New Zealand",
+      "role": "Map data",
+      "license_status": "**CC BY 3.0 NZ** in Apple’s specific credit",
+      "reuse": "Source-direct under credited version"
+    },
+    {
+      "provider": "Nancy Milholland",
+      "role": "Map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "UK public-sector information, unspecified",
+      "role": "Unspecified component",
+      "license_status": "**Open Government Licence v3.0**",
+      "reuse": "Source-direct when dataset identified"
+    },
+    {
+      "provider": "NSW Rural Fire Service",
+      "role": "Fire/emergency map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Queensland Fire and Emergency Services",
+      "role": "Fire/emergency map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution; verify Apple hyperlink"
+    },
+    {
+      "provider": "Vejdirektoratet",
+      "role": "Map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Victoria Dept. Environment, Land, Water & Planning",
+      "role": "Map data",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    }
+  ],
+  "open_source_direct_transit": [
+    {
+      "provider": "AC Transit",
+      "role": "Alameda County, California",
+      "license_status": "**CC BY 3.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Adelaide Metro",
+      "role": "Adelaide",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Arvin Transit",
+      "role": "Arvin, California",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "City of Brampton",
+      "role": "Brampton, Ontario",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "City of Calgary / Calgary Transit",
+      "role": "Calgary",
+      "license_status": "**Open Government License**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "City of Saint John",
+      "role": "Saint John",
+      "license_status": "**Open Government License**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "City of Santa Monica",
+      "role": "Santa Monica",
+      "license_status": "**ODC Attribution License**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "CUTR-at-USF",
+      "role": "Transit data",
+      "license_status": "**Apache License 2.0** stated by Apple",
+      "reuse": "Source-direct subject to exact dataset scope"
+    },
+    {
+      "provider": "Environment Canterbury",
+      "role": "Canterbury",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Gobierno Vasco",
+      "role": "Basque Country",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Halifax",
+      "role": "Halifax, Nova Scotia",
+      "license_status": "**Open Government License**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "UK public-sector sources inside ITO GB feed",
+      "role": "Great Britain transit",
+      "license_status": "**OGL v2.0** upstream",
+      "reuse": "Source-direct only from upstream source"
+    },
+    {
+      "provider": "Irish National Transport Authority",
+      "role": "Upstream Irish public-sector transit data",
+      "license_status": "**CC BY 4.0 International**",
+      "reuse": "Source-direct from NTA"
+    },
+    {
+      "provider": "Town of Milton",
+      "role": "Milton, Ontario",
+      "license_status": "**Open Government Licence**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Niagara Region",
+      "role": "Ontario",
+      "license_status": "**Open Government Licence**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "OpenStreetMap contributors",
+      "role": "Certain map data within NVBW-related material",
+      "license_status": "**ODbL**",
+      "reuse": "Source-direct under ODbL"
+    },
+    {
+      "provider": "City of Ottawa",
+      "role": "Ottawa",
+      "license_status": "**Open Government License**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Pinpoint",
+      "role": "Santa Cruz, California",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Queensland Government",
+      "role": "Queensland",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Renfe",
+      "role": "Catalonia/Spain",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Rider Transit",
+      "role": "Concord/Kannapolis",
+      "license_status": "**CC BY 3.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Santa Cruz Metropolitan Transit District",
+      "role": "Santa Cruz",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "San Joaquin RTD",
+      "role": "Stockton / San Joaquin",
+      "license_status": "**CC BY 3.0 Unported**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "STTR",
+      "role": "Québec, Canada",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Transport for London",
+      "role": "London",
+      "license_status": "**TfL Open Data**",
+      "reuse": "Source-direct under TfL terms"
+    },
+    {
+      "provider": "Town of Oakville",
+      "role": "Oakville, Ontario",
+      "license_status": "**Open Government Licence**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "Ayuntamiento de València",
+      "role": "Valencia",
+      "license_status": "**CC BY 4.0**",
+      "reuse": "Source-direct + attribution"
+    },
+    {
+      "provider": "VBB Verkehrsverbund Berlin-Brandenburg",
+      "role": "Berlin",
+      "license_status": "**CC BY 3.0 DE**, adapted for Apple Maps; no warranty",
+      "reuse": "Source-direct under VBB source terms"
+    },
+    {
+      "provider": "State of Victoria",
+      "role": "Victoria transit",
+      "license_status": "**CC BY 4.0 Australia**",
+      "reuse": "Source-direct + attribution"
+    }
+  ],
+  "proprietary_highlights_general": [
+    {
+      "provider": "TomTom",
+      "role": "Traffic incidents",
+      "license_status": "**Explicitly proprietary**; copyright/database/IP rights",
+      "reuse": "Separate commercial license"
+    },
+    {
+      "provider": "Boston Children’s Hospital",
+      "role": "Vaccine/location business-listing data",
+      "license_status": "**All rights reserved**",
+      "reuse": "Separate permission"
+    },
+    {
+      "provider": "VaccineFinder.org",
+      "role": "Vaccine/location business-listing data",
+      "license_status": "**All rights reserved**",
+      "reuse": "Separate permission"
+    },
+    {
+      "provider": "CoreLogic",
+      "role": "**U.S. property parcel data**",
+      "license_status": "©/commercial; no open license stated",
+      "reuse": "Separate commercial license"
+    },
+    {
+      "provider": "Department of Natural Resources Canada / CanVec",
+      "role": "CanVec map data",
+      "license_status": "**All rights reserved** in notice",
+      "reuse": "Separate/check official terms"
+    },
+    {
+      "provider": "Canada Post Corporation",
+      "role": "Postal Code OM source underlying DMTI sublicense",
+      "license_status": "**Proprietary/licensed**",
+      "reuse": "Do not infer reuse"
+    },
+    {
+      "provider": "GasBuddy / OpenStore LLC",
+      "role": "Data type **not specified**",
+      "license_status": "**All rights reserved**",
+      "reuse": "Separate permission"
+    },
+    {
+      "provider": "Maxar Technologies, Inc.",
+      "role": "Map data",
+      "license_status": "©/commercial; no open license identified",
+      "reuse": "Separate commercial license"
+    }
+  ]
 }
